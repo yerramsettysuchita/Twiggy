@@ -1,0 +1,32 @@
+{
+  "about": "Search relevance set (owner audit P0.2, 26 Dec 2026). For each query, 'relevant' lists the catalogue base dishes a person typing it wants. A restaurant is relevant to a query in a city when it serves one of those base dishes. Measured for a nonveg user with no allergens in each of the 6 cities, so safety filtering does not hide anything. 'note' says why a query is in the set.",
+  "queries": [
+    {"q": "biryani", "relevant": ["Egg Biryani", "Hyderabadi Chicken Biryani", "Mutton Biryani", "Paneer Biryani", "Veg Dum Biryani"], "note": "the owner's example; restaurant names like 'Biryani Cafe' serve other cuisines"},
+    {"q": "biriyani", "relevant": ["Egg Biryani", "Hyderabadi Chicken Biryani", "Mutton Biryani", "Paneer Biryani", "Veg Dum Biryani"], "note": "common misspelling"},
+    {"q": "briyani", "relevant": ["Egg Biryani", "Hyderabadi Chicken Biryani", "Mutton Biryani", "Paneer Biryani", "Veg Dum Biryani"], "note": "misspelling (swapped letters)"},
+    {"q": "chicken biryani", "relevant": ["Hyderabadi Chicken Biryani"], "note": "two words; none in Bengaluru, Delhi, Pune"},
+    {"q": "veg biryani", "relevant": ["Veg Dum Biryani"], "note": "two words"},
+    {"q": "dosa", "relevant": ["Masala Dosa", "Mysore Masala Dosa"], "note": "names like 'Dosa House' serve other cuisines"},
+    {"q": "dosai", "relevant": ["Masala Dosa", "Mysore Masala Dosa"], "note": "Tamil spelling"},
+    {"q": "paneer", "relevant": ["Chilli Paneer", "Kadai Paneer", "Paneer Biryani", "Paneer Butter Masala", "Paneer Tikka Salad"], "note": "ingredient"},
+    {"q": "panner", "relevant": ["Chilli Paneer", "Kadai Paneer", "Paneer Biryani", "Paneer Butter Masala", "Paneer Tikka Salad"], "note": "the owner's misspelling example"},
+    {"q": "ice cream", "relevant": ["Chocolate Brownie", "Fruit Custard", "Gulab Jamun", "Peanut Chikki", "Rasmalai"], "note": "no ice cream exists in the dataset; desserts are the honest nearest match, labelled as such"},
+    {"q": "desserts", "relevant": ["Chocolate Brownie", "Fruit Custard", "Gulab Jamun", "Peanut Chikki", "Rasmalai"], "note": "category word"},
+    {"q": "sweets", "relevant": ["Chocolate Brownie", "Fruit Custard", "Gulab Jamun", "Peanut Chikki", "Rasmalai"], "note": "names like 'Sweet House' serve other cuisines"},
+    {"q": "chinese", "relevant": ["Chilli Paneer", "Egg Fried Rice", "Kung Pao Chicken", "Schezwan Fried Rice", "Veg Hakka Noodles", "Veg Manchurian"], "note": "cuisine word, no dish is named Chinese"},
+    {"q": "noodles", "relevant": ["Veg Hakka Noodles"], "note": "plural"},
+    {"q": "fried rice", "relevant": ["Egg Fried Rice", "Schezwan Fried Rice"], "note": "two words"},
+    {"q": "manchurian", "relevant": ["Veg Manchurian"], "note": "single dish"},
+    {"q": "manchuria", "relevant": ["Veg Manchurian"], "note": "misspelling (missing letter)"},
+    {"q": "idli", "relevant": ["Idli Sambar"], "note": "single dish"},
+    {"q": "vada", "relevant": ["Medu Vada", "Vada Pav"], "note": "word in two dishes"},
+    {"q": "pav bhaji", "relevant": ["Pav Bhaji"], "note": "must not match Vada Pav"},
+    {"q": "butter chicken", "relevant": ["Butter Chicken"], "note": "must not match Paneer Butter Masala"},
+    {"q": "fish", "relevant": ["Fish Fry"], "note": "allergen word too"},
+    {"q": "prawns", "relevant": ["Prawn Curry"], "note": "plural"},
+    {"q": "gulab jamun", "relevant": ["Gulab Jamun"], "note": "two words"},
+    {"q": "gulab jamoon", "relevant": ["Gulab Jamun"], "note": "misspelling"},
+    {"q": "chaat", "relevant": ["Sprouts Chaat"], "note": "names like 'Chaat House' serve other cuisines"},
+    {"q": "thali", "relevant": ["Veg Thali (Coastal)"], "note": "single dish"}
+  ]
+}

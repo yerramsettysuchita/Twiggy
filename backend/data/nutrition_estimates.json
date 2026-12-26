@@ -1,0 +1,615 @@
+{
+  "about": "Estimated energy and protein per typical serving for each of the 46 base dishes. The Twiggy dataset has no nutrition data. Values are ranges, not measurements: recipes and portions vary by restaurant. Shown everywhere as 'Estimated' and never used in safety guardrails.",
+  "method": "IFCT 2017 covers raw ingredients, not cooked dishes, so for Indian dishes the range is built from typical home-recipe ingredient weights multiplied by IFCT 2017 per-100 g values, plus cooking fat. For dishes outside Indian home cooking (brownie, Indo-Chinese, quinoa and grilled chicken bowls) the range is anchored on the closest USDA FoodData Central (FNDDS) survey food, scaled to the serving.",
+  "verification": "verified=false means the range has not yet been checked line by line against the cited source. Check before quoting a number in public.",
+  "sources": {
+    "ifct2017": {
+      "name": "Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad",
+      "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+    },
+    "usda_fdc": {
+      "name": "USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)",
+      "url": "https://fdc.nal.usda.gov/"
+    }
+  },
+  "dishes": {
+    "Aloo Paratha": {
+      "serving": "2 parathas with butter (~250 g)",
+      "kcal": [
+        450,
+        600
+      ],
+      "protein_g": [
+        10,
+        14
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Bhel Puri": {
+      "serving": "1 plate (~150 g)",
+      "kcal": [
+        250,
+        350
+      ],
+      "protein_g": [
+        6,
+        9
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Butter Chicken": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        400,
+        550
+      ],
+      "protein_g": [
+        28,
+        36
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Chettinad Chicken": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        350,
+        480
+      ],
+      "protein_g": [
+        28,
+        36
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Chicken Kathi Roll": {
+      "serving": "1 roll (~220 g)",
+      "kcal": [
+        400,
+        550
+      ],
+      "protein_g": [
+        22,
+        30
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Chilli Paneer": {
+      "serving": "1 plate (~200 g)",
+      "kcal": [
+        400,
+        520
+      ],
+      "protein_g": [
+        16,
+        22
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Chocolate Brownie": {
+      "serving": "1 piece (~80 g)",
+      "kcal": [
+        330,
+        420
+      ],
+      "protein_g": [
+        4,
+        6
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Chole Bhature": {
+      "serving": "2 bhature with chole (~350 g)",
+      "kcal": [
+        650,
+        850
+      ],
+      "protein_g": [
+        18,
+        24
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Crab Masala": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        280,
+        400
+      ],
+      "protein_g": [
+        24,
+        32
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Dabeli": {
+      "serving": "1 piece (~150 g)",
+      "kcal": [
+        250,
+        330
+      ],
+      "protein_g": [
+        6,
+        8
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Dal Makhani": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        320,
+        450
+      ],
+      "protein_g": [
+        12,
+        16
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Egg Biryani": {
+      "serving": "1 plate (~350 g)",
+      "kcal": [
+        550,
+        700
+      ],
+      "protein_g": [
+        18,
+        24
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Egg Fried Rice": {
+      "serving": "1 plate (~300 g)",
+      "kcal": [
+        450,
+        600
+      ],
+      "protein_g": [
+        14,
+        20
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Fish Fry": {
+      "serving": "2 pieces (~200 g)",
+      "kcal": [
+        300,
+        420
+      ],
+      "protein_g": [
+        30,
+        38
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Fruit Custard": {
+      "serving": "1 bowl (~150 g)",
+      "kcal": [
+        180,
+        260
+      ],
+      "protein_g": [
+        4,
+        6
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Grilled Chicken Bowl": {
+      "serving": "1 bowl (~350 g)",
+      "kcal": [
+        450,
+        600
+      ],
+      "protein_g": [
+        35,
+        45
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Gulab Jamun": {
+      "serving": "2 pieces (~100 g)",
+      "kcal": [
+        300,
+        380
+      ],
+      "protein_g": [
+        4,
+        6
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Hyderabadi Chicken Biryani": {
+      "serving": "1 plate (~350 g)",
+      "kcal": [
+        600,
+        800
+      ],
+      "protein_g": [
+        28,
+        38
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Idli Sambar": {
+      "serving": "3 idli with sambar (~300 g)",
+      "kcal": [
+        250,
+        350
+      ],
+      "protein_g": [
+        9,
+        13
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Jeera Rice": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        320,
+        420
+      ],
+      "protein_g": [
+        6,
+        8
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Kadai Paneer": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        380,
+        500
+      ],
+      "protein_g": [
+        16,
+        22
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Kung Pao Chicken": {
+      "serving": "1 plate (~250 g)",
+      "kcal": [
+        400,
+        520
+      ],
+      "protein_g": [
+        28,
+        34
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Lemon Rice": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        350,
+        450
+      ],
+      "protein_g": [
+        6,
+        9
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Masala Dosa": {
+      "serving": "1 dosa with chutney and sambar (~300 g)",
+      "kcal": [
+        350,
+        450
+      ],
+      "protein_g": [
+        7,
+        10
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Medu Vada": {
+      "serving": "2 vadas with sambar (~250 g)",
+      "kcal": [
+        300,
+        400
+      ],
+      "protein_g": [
+        9,
+        12
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Millet Khichdi": {
+      "serving": "1 bowl (~300 g)",
+      "kcal": [
+        300,
+        400
+      ],
+      "protein_g": [
+        10,
+        14
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Mutton Biryani": {
+      "serving": "1 plate (~350 g)",
+      "kcal": [
+        650,
+        850
+      ],
+      "protein_g": [
+        28,
+        36
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Mysore Masala Dosa": {
+      "serving": "1 dosa with chutney and sambar (~300 g)",
+      "kcal": [
+        380,
+        480
+      ],
+      "protein_g": [
+        7,
+        10
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Paneer Biryani": {
+      "serving": "1 plate (~350 g)",
+      "kcal": [
+        600,
+        780
+      ],
+      "protein_g": [
+        20,
+        26
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Paneer Butter Masala": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        420,
+        560
+      ],
+      "protein_g": [
+        16,
+        22
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Paneer Tikka Salad": {
+      "serving": "1 bowl (~300 g)",
+      "kcal": [
+        300,
+        420
+      ],
+      "protein_g": [
+        18,
+        26
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Pani Puri": {
+      "serving": "6 puris (~150 g)",
+      "kcal": [
+        200,
+        300
+      ],
+      "protein_g": [
+        4,
+        6
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Pav Bhaji": {
+      "serving": "2 pav with bhaji (~350 g)",
+      "kcal": [
+        450,
+        600
+      ],
+      "protein_g": [
+        11,
+        15
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Peanut Chikki": {
+      "serving": "1 bar (~50 g)",
+      "kcal": [
+        230,
+        280
+      ],
+      "protein_g": [
+        7,
+        10
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Prawn Curry": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        280,
+        400
+      ],
+      "protein_g": [
+        24,
+        30
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Quinoa Salad": {
+      "serving": "1 bowl (~300 g)",
+      "kcal": [
+        300,
+        400
+      ],
+      "protein_g": [
+        9,
+        13
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Rasmalai": {
+      "serving": "2 pieces (~150 g)",
+      "kcal": [
+        250,
+        350
+      ],
+      "protein_g": [
+        7,
+        10
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Rava Upma": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        300,
+        400
+      ],
+      "protein_g": [
+        7,
+        10
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Rogan Josh": {
+      "serving": "1 bowl (~250 g)",
+      "kcal": [
+        400,
+        520
+      ],
+      "protein_g": [
+        26,
+        32
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Schezwan Fried Rice": {
+      "serving": "1 plate (~300 g)",
+      "kcal": [
+        450,
+        580
+      ],
+      "protein_g": [
+        8,
+        12
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Sprouts Chaat": {
+      "serving": "1 bowl (~200 g)",
+      "kcal": [
+        180,
+        260
+      ],
+      "protein_g": [
+        10,
+        14
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Vada Pav": {
+      "serving": "1 piece (~150 g)",
+      "kcal": [
+        280,
+        350
+      ],
+      "protein_g": [
+        6,
+        8
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Veg Dum Biryani": {
+      "serving": "1 plate (~350 g)",
+      "kcal": [
+        480,
+        620
+      ],
+      "protein_g": [
+        10,
+        14
+      ],
+      "source": "ifct2017",
+      "verified": false
+    },
+    "Veg Hakka Noodles": {
+      "serving": "1 plate (~300 g)",
+      "kcal": [
+        400,
+        520
+      ],
+      "protein_g": [
+        9,
+        13
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Veg Manchurian": {
+      "serving": "1 plate with gravy (~250 g)",
+      "kcal": [
+        350,
+        450
+      ],
+      "protein_g": [
+        6,
+        9
+      ],
+      "source": "usda_fdc",
+      "verified": false
+    },
+    "Veg Thali (Coastal)": {
+      "serving": "1 thali (~600 g)",
+      "kcal": [
+        700,
+        950
+      ],
+      "protein_g": [
+        18,
+        26
+      ],
+      "source": "ifct2017",
+      "verified": false
+    }
+  }
+}

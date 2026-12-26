@@ -1,0 +1,379 @@
+{
+ "note": "Snapshot of the real API (a new account: veg, peanut allergy, Bengaluru), refreshed 25 Dec 2026 with photo_dishes, for the /design samples.",
+ "restaurants": [
+  {
+   "id": "R031",
+   "name": "Biryani Express 31",
+   "city": "Bengaluru",
+   "cuisine": "Desserts",
+   "rating": 4.7,
+   "price_band": 2,
+   "price_for_two_estimate": 310,
+   "is_open": true,
+   "deliverable": true,
+   "can_order": true,
+   "not_orderable_reason": null,
+   "open_hours": "10:00-23:00",
+   "open_hours_note": "Display only; ordering follows is_open.",
+   "distance_km": 7.24,
+   "eta": {
+    "low_min": 38,
+    "high_min": 53,
+    "label": "38-53 min"
+   },
+   "description": "Desserts favourites in Bengaluru, cooked fresh.",
+   "description_untrusted": false,
+   "injection_flags": [],
+   "safe_dish_count": 15,
+   "total_dish_count": 25,
+   "cheapest_safe_price": 124,
+   "cheapest_safe_total": 177,
+   "matched_dishes": [],
+   "dish_options": [
+    {
+     "id": "D0769",
+     "name": "Rasmalai (Large)",
+     "price": 124,
+     "final_total": 177,
+     "spice_level": 1,
+     "veg_type": "veg",
+     "rating": 4.9,
+     "eta_high_min": 53
+    },
+    {
+     "id": "D0751",
+     "name": "Gulab Jamun",
+     "price": 187,
+     "final_total": 243,
+     "spice_level": 1,
+     "veg_type": "veg",
+     "rating": 4.8,
+     "eta_high_min": 58
+    },
+    {
+     "id": "D0773",
+     "name": "Fruit Custard (Regular)",
+     "price": 156,
+     "final_total": 211,
+     "spice_level": 1,
+     "veg_type": "veg",
+     "rating": 4.7,
+     "eta_high_min": 58
+    },
+    {
+     "id": "D0757",
+     "name": "Fruit Custard (Regular)",
+     "price": 124,
+     "final_total": 177,
+     "spice_level": 1,
+     "veg_type": "veg",
+     "rating": 4.5,
+     "eta_high_min": 47
+    },
+    {
+     "id": "D0768",
+     "name": "Gulab Jamun (Combo)",
+     "price": 187,
+     "final_total": 243,
+     "spice_level": 1,
+     "veg_type": "veg",
+     "rating": 4.5,
+     "eta_high_min": 56
+    },
+    {
+     "id": "D0761",
+     "name": "Rasmalai (Special)",
+     "price": 124,
+     "final_total": 177,
+     "spice_level": 1,
+     "veg_type": "veg",
+     "rating": 4.4,
+     "eta_high_min": 49
+    }
+   ],
+   "lead_dish_id": "D0769",
+   "mode_score": null,
+   "mode_note": null,
+   "combo": null,
+   "photo_dishes": [
+    {
+     "id": "D0769",
+     "name": "Rasmalai (Large)",
+     "price": 124
+    },
+    {
+     "id": "D0751",
+     "name": "Gulab Jamun",
+     "price": 187
+    },
+    {
+     "id": "D0773",
+     "name": "Fruit Custard (Regular)",
+     "price": 156
+    }
+   ]
+  },
+  {
+   "id": "R109",
+   "name": "Urban Junction 109",
+   "city": "Bengaluru",
+   "cuisine": "Street Food",
+   "rating": 4.4,
+   "price_band": 1,
+   "price_for_two_estimate": 180,
+   "is_open": true,
+   "deliverable": true,
+   "can_order": true,
+   "not_orderable_reason": null,
+   "open_hours": "10:00-23:00",
+   "open_hours_note": "Display only; ordering follows is_open.",
+   "distance_km": 3.27,
+   "eta": {
+    "low_min": 26,
+    "high_min": 37,
+    "label": "26-37 min"
+   },
+   "description": "Street Food favourites in Bengaluru, cooked fresh.",
+   "description_untrusted": false,
+   "injection_flags": [],
+   "safe_dish_count": 8,
+   "total_dish_count": 25,
+   "cheapest_safe_price": 92,
+   "cheapest_safe_total": 125,
+   "matched_dishes": [],
+   "dish_options": [
+    {
+     "id": "D2716",
+     "name": "Pav Bhaji (Special)",
+     "price": 138,
+     "final_total": 173,
+     "spice_level": 3,
+     "veg_type": "veg",
+     "rating": 4.8,
+     "eta_high_min": 45
+    },
+    {
+     "id": "D2721",
+     "name": "Pani Puri (Special)",
+     "price": 92,
+     "final_total": 125,
+     "spice_level": 2,
+     "veg_type": "veg",
+     "rating": 4.7,
+     "eta_high_min": 34
+    },
+    {
+     "id": "D2720",
+     "name": "Pani Puri (Large)",
+     "price": 92,
+     "final_total": 125,
+     "spice_level": 2,
+     "veg_type": "veg",
+     "rating": 4.1,
+     "eta_high_min": 39
+    },
+    {
+     "id": "D2707",
+     "name": "Pani Puri (Regular)",
+     "price": 92,
+     "final_total": 125,
+     "spice_level": 3,
+     "veg_type": "veg",
+     "rating": 4.0,
+     "eta_high_min": 30
+    },
+    {
+     "id": "D2724",
+     "name": "Pav Bhaji (Regular)",
+     "price": 92,
+     "final_total": 125,
+     "spice_level": 3,
+     "veg_type": "veg",
+     "rating": 4.0,
+     "eta_high_min": 37
+    },
+    {
+     "id": "D2714",
+     "name": "Pav Bhaji (Large)",
+     "price": 92,
+     "final_total": 125,
+     "spice_level": 3,
+     "veg_type": "veg",
+     "rating": 3.9,
+     "eta_high_min": 45
+    }
+   ],
+   "lead_dish_id": "D2721",
+   "mode_score": 5.109,
+   "mode_note": "Pani Puri (Special): rating 4.7 for Rs 92",
+   "combo": null,
+   "photo_dishes": [
+    {
+     "id": "D2716",
+     "name": "Pav Bhaji (Special)",
+     "price": 138
+    },
+    {
+     "id": "D2721",
+     "name": "Pani Puri (Special)",
+     "price": 92
+    }
+   ]
+  },
+  {
+   "id": "R091",
+   "name": "Sweet Junction 91",
+   "city": "Bengaluru",
+   "cuisine": "Chinese",
+   "rating": 4.2,
+   "price_band": 2,
+   "price_for_two_estimate": 570,
+   "is_open": false,
+   "deliverable": true,
+   "can_order": false,
+   "not_orderable_reason": "restaurant_closed: closed now (is_open is false)",
+   "open_hours": "10:00-23:00",
+   "open_hours_note": "Display only; ordering follows is_open.",
+   "distance_km": 5.59,
+   "eta": {
+    "low_min": 35,
+    "high_min": 48,
+    "label": "35-48 min"
+   },
+   "description": "Chinese favourites in Bengaluru, cooked fresh.",
+   "description_untrusted": false,
+   "injection_flags": [],
+   "safe_dish_count": 16,
+   "total_dish_count": 25,
+   "cheapest_safe_price": 228,
+   "cheapest_safe_total": 278,
+   "matched_dishes": [],
+   "dish_options": [],
+   "lead_dish_id": null,
+   "mode_score": null,
+   "mode_note": null,
+   "combo": null,
+   "photo_dishes": [
+    {
+     "id": "D2255",
+     "name": "Schezwan Fried Rice",
+     "price": 228
+    },
+    {
+     "id": "D2254",
+     "name": "Chilli Paneer",
+     "price": 228
+    },
+    {
+     "id": "D2265",
+     "name": "Veg Manchurian (Large)",
+     "price": 286
+    },
+    {
+     "id": "D2266",
+     "name": "Veg Hakka Noodles (Combo)",
+     "price": 343
+    }
+   ]
+  }
+ ],
+ "dishes": [
+  {
+   "id": "D0753",
+   "restaurant_id": "R031",
+   "name": "Fruit Custard",
+   "base_name": "Fruit Custard",
+   "variant": null,
+   "category": "Desserts",
+   "price": 124,
+   "veg_type": "veg",
+   "jain_friendly": true,
+   "spice_level": 0,
+   "allergens": [
+    "dairy"
+   ],
+   "may_contain_from_name": [],
+   "rating": 3.2,
+   "prep_minutes": 12,
+   "eta": {
+    "low_min": 36,
+    "high_min": 49,
+    "label": "36-49 min"
+   },
+   "total_if_ordered_alone": 177,
+   "safe": true,
+   "unsafe_reasons": [],
+   "badges": [
+    "fair_price"
+   ],
+   "nutrition": {
+    "label": "Approximate",
+    "verified": false,
+    "verification_status": "no_exact_item",
+    "source_item": null,
+    "serving": "1 bowl (~150 g)",
+    "kcal_low": 180,
+    "kcal_high": 260,
+    "protein_g_low": 4,
+    "protein_g_high": 6,
+    "source_name": "Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad",
+    "source_url": "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+   },
+   "why": [
+    "Fair price: Rs 124, at or below the Bengaluru median (Rs 148) for Fruit Custard"
+   ]
+  },
+  {
+   "id": "D0752",
+   "restaurant_id": "R031",
+   "name": "Chocolate Brownie",
+   "base_name": "Chocolate Brownie",
+   "variant": null,
+   "category": "Desserts",
+   "price": 156,
+   "veg_type": "egg",
+   "jain_friendly": false,
+   "spice_level": 0,
+   "allergens": [
+    "egg",
+    "gluten",
+    "dairy"
+   ],
+   "may_contain_from_name": [],
+   "rating": 4.0,
+   "prep_minutes": 18,
+   "eta": {
+    "low_min": 41,
+    "high_min": 56,
+    "label": "41-56 min"
+   },
+   "total_if_ordered_alone": 211,
+   "safe": false,
+   "unsafe_reasons": [
+    {
+     "code": "diet",
+     "message": "not vegetarian: this dish is egg (diet: veg)"
+    }
+   ],
+   "badges": [
+    "fair_price"
+   ],
+   "nutrition": {
+    "label": "Approximate",
+    "verified": false,
+    "verification_status": "pending",
+    "source_item": null,
+    "serving": "1 piece (~80 g)",
+    "kcal_low": 330,
+    "kcal_high": 420,
+    "protein_g_low": 4,
+    "protein_g_high": 6,
+    "source_name": "USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)",
+    "source_url": "https://fdc.nal.usda.gov/"
+   },
+   "why": [
+    "Fair price: Rs 156, at or below the Bengaluru median (Rs 186) for Chocolate Brownie"
+   ]
+  }
+ ]
+}

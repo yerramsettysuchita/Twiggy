@@ -1,0 +1,349 @@
+{
+ "about": "Preset delivery addresses: 5 well-known public places per city, geocoded once by scripts/geocode_landmarks.py. Road routes from every restaurant to each are in routes.json.",
+ "attribution": "Geocoding (c) OpenStreetMap contributors, ODbL, via Nominatim.",
+ "generated_on": "2026-12-23",
+ "cities": {
+  "Bengaluru": [
+   {
+    "id": "BLR-1",
+    "name": "Cubbon Park",
+    "area": "Kasturba Road",
+    "city": "Bengaluru",
+    "address": "Cubbon Park, Kasturba Road, Bengaluru",
+    "lat": 12.974253,
+    "lng": 77.592191,
+    "km_from_centre": 0.39,
+    "osm": "way/22895320"
+   },
+   {
+    "id": "BLR-2",
+    "name": "Vidhana Soudha",
+    "area": "Ambedkar Veedhi",
+    "city": "Bengaluru",
+    "address": "Vidhana Soudha, Ambedkar Veedhi, Bengaluru",
+    "lat": 12.977209,
+    "lng": 77.590002,
+    "km_from_centre": 0.8,
+    "osm": "node/663551443"
+   },
+   {
+    "id": "BLR-3",
+    "name": "Bangalore Palace",
+    "area": "Vasanth Nagar",
+    "city": "Bengaluru",
+    "address": "Bangalore Palace, Vasanth Nagar, Bengaluru",
+    "lat": 12.998595,
+    "lng": 77.592009,
+    "km_from_centre": 3.01,
+    "osm": "way/143384387"
+   },
+   {
+    "id": "BLR-4",
+    "name": "KSR Bengaluru City Railway Station",
+    "area": "Majestic",
+    "city": "Bengaluru",
+    "address": "KSR Bengaluru City Railway Station, Majestic, Bengaluru",
+    "lat": 12.978147,
+    "lng": 77.569562,
+    "km_from_centre": 2.81,
+    "osm": "way/373566738"
+   },
+   {
+    "id": "BLR-5",
+    "name": "M. Chinnaswamy Stadium",
+    "area": "MG Road",
+    "city": "Bengaluru",
+    "address": "M. Chinnaswamy Stadium, MG Road, Bengaluru",
+    "lat": 12.978813,
+    "lng": 77.599577,
+    "km_from_centre": 0.97,
+    "osm": "way/28126916"
+   }
+  ],
+  "Mumbai": [
+   {
+    "id": "BOM-1",
+    "name": "Mumbai Airport (CSMIA)",
+    "area": "Vile Parle East",
+    "city": "Mumbai",
+    "address": "Mumbai Airport (CSMIA), Vile Parle East, Mumbai",
+    "lat": 19.090138,
+    "lng": 72.863822,
+    "km_from_centre": 2.14,
+    "osm": "way/22826676"
+   },
+   {
+    "id": "BOM-2",
+    "name": "Shivaji Park",
+    "area": "Dadar",
+    "city": "Mumbai",
+    "address": "Shivaji Park, Dadar, Mumbai",
+    "lat": 19.027279,
+    "lng": 72.838398,
+    "km_from_centre": 6.81,
+    "osm": "way/113711205"
+   },
+   {
+    "id": "BOM-3",
+    "name": "Juhu Beach",
+    "area": "Juhu",
+    "city": "Mumbai",
+    "address": "Juhu Beach, Juhu, Mumbai",
+    "lat": 19.102652,
+    "lng": 72.824679,
+    "km_from_centre": 6.31,
+    "osm": "way/151253238"
+   },
+   {
+    "id": "BOM-4",
+    "name": "Powai Lake",
+    "area": "Powai",
+    "city": "Mumbai",
+    "address": "Powai Lake, Powai, Mumbai",
+    "lat": 19.12772,
+    "lng": 72.906214,
+    "km_from_centre": 6.48,
+    "osm": "relation/8546709"
+   },
+   {
+    "id": "BOM-5",
+    "name": "Bandstand Promenade",
+    "area": "Bandra West",
+    "city": "Mumbai",
+    "address": "Bandstand Promenade, Bandra West, Mumbai",
+    "lat": 19.050504,
+    "lng": 72.821412,
+    "km_from_centre": 6.56,
+    "osm": "way/31184544"
+   }
+  ],
+  "Delhi": [
+   {
+    "id": "DEL-1",
+    "name": "India Gate",
+    "area": "Kartavya Path",
+    "city": "Delhi",
+    "address": "India Gate, Kartavya Path, Delhi",
+    "lat": 28.612933,
+    "lng": 77.229493,
+    "km_from_centre": 2.0,
+    "osm": "way/361709652"
+   },
+   {
+    "id": "DEL-2",
+    "name": "Connaught Place",
+    "area": "Central Delhi",
+    "city": "Delhi",
+    "address": "Connaught Place, Central Delhi, Delhi",
+    "lat": 28.63177,
+    "lng": 77.21938,
+    "km_from_centre": 2.23,
+    "osm": "node/561299050"
+   },
+   {
+    "id": "DEL-3",
+    "name": "Red Fort",
+    "area": "Chandni Chowk",
+    "city": "Delhi",
+    "address": "Red Fort, Chandni Chowk, Delhi",
+    "lat": 28.656081,
+    "lng": 77.240796,
+    "km_from_centre": 5.62,
+    "osm": "way/264863907"
+   },
+   {
+    "id": "DEL-4",
+    "name": "Humayun's Tomb",
+    "area": "Nizamuddin",
+    "city": "Delhi",
+    "address": "Humayun's Tomb, Nizamuddin, Delhi",
+    "lat": 28.593014,
+    "lng": 77.248272,
+    "km_from_centre": 4.48,
+    "osm": "relation/2914318"
+   },
+   {
+    "id": "DEL-5",
+    "name": "Lotus Temple",
+    "area": "Kalkaji",
+    "city": "Delhi",
+    "address": "Lotus Temple, Kalkaji, Delhi",
+    "lat": 28.553363,
+    "lng": 77.258606,
+    "km_from_centre": 8.29,
+    "osm": "way/44827278"
+   }
+  ],
+  "Hyderabad": [
+   {
+    "id": "HYD-1",
+    "name": "Charminar",
+    "area": "Old City",
+    "city": "Hyderabad",
+    "address": "Charminar, Old City, Hyderabad",
+    "lat": 17.361602,
+    "lng": 78.474642,
+    "km_from_centre": 2.9,
+    "osm": "way/238186115"
+   },
+   {
+    "id": "HYD-2",
+    "name": "Birla Mandir",
+    "area": "Naubath Pahad",
+    "city": "Hyderabad",
+    "address": "Birla Mandir, Naubath Pahad, Hyderabad",
+    "lat": 17.405698,
+    "lng": 78.469259,
+    "km_from_centre": 2.95,
+    "osm": "way/318505362"
+   },
+   {
+    "id": "HYD-3",
+    "name": "Salar Jung Museum",
+    "area": "Darulshifa",
+    "city": "Hyderabad",
+    "address": "Salar Jung Museum, Darulshifa, Hyderabad",
+    "lat": 17.371392,
+    "lng": 78.48015,
+    "km_from_centre": 1.67,
+    "osm": "way/238284090"
+   },
+   {
+    "id": "HYD-4",
+    "name": "Golconda Fort",
+    "area": "Ibrahim Bagh",
+    "city": "Hyderabad",
+    "address": "Golconda Fort, Ibrahim Bagh, Hyderabad",
+    "lat": 17.383367,
+    "lng": 78.401099,
+    "km_from_centre": 9.09,
+    "osm": "relation/9128913"
+   },
+   {
+    "id": "HYD-5",
+    "name": "Lumbini Park",
+    "area": "Hussain Sagar",
+    "city": "Hyderabad",
+    "address": "Lumbini Park, Hussain Sagar, Hyderabad",
+    "lat": 17.409714,
+    "lng": 78.472823,
+    "km_from_centre": 3.12,
+    "osm": "way/29124134"
+   }
+  ],
+  "Chennai": [
+   {
+    "id": "MAA-1",
+    "name": "Marina Beach",
+    "area": "Triplicane",
+    "city": "Chennai",
+    "address": "Marina Beach, Triplicane, Chennai",
+    "lat": 13.053275,
+    "lng": 80.283311,
+    "km_from_centre": 3.55,
+    "osm": "way/22902280"
+   },
+   {
+    "id": "MAA-2",
+    "name": "Chennai Central Railway Station",
+    "area": "Park Town",
+    "city": "Chennai",
+    "address": "Chennai Central Railway Station, Park Town, Chennai",
+    "lat": 13.082423,
+    "lng": 80.275962,
+    "km_from_centre": 0.57,
+    "osm": "node/2481969291"
+   },
+   {
+    "id": "MAA-3",
+    "name": "Kapaleeshwarar Temple",
+    "area": "Mylapore",
+    "city": "Chennai",
+    "address": "Kapaleeshwarar Temple, Mylapore, Chennai",
+    "lat": 13.033434,
+    "lng": 80.268696,
+    "km_from_centre": 5.48,
+    "osm": "relation/21203725"
+   },
+   {
+    "id": "MAA-4",
+    "name": "Valluvar Kottam",
+    "area": "Nungambakkam",
+    "city": "Chennai",
+    "address": "Valluvar Kottam, Nungambakkam, Chennai",
+    "lat": 13.054076,
+    "lng": 80.241827,
+    "km_from_centre": 4.46,
+    "osm": "way/209535268"
+   },
+   {
+    "id": "MAA-5",
+    "name": "Pondy Bazaar",
+    "area": "T. Nagar",
+    "city": "Chennai",
+    "address": "Pondy Bazaar, T. Nagar, Chennai",
+    "lat": 13.040848,
+    "lng": 80.238918,
+    "km_from_centre": 5.79,
+    "osm": "node/14509161894"
+   }
+  ],
+  "Pune": [
+   {
+    "id": "PNQ-1",
+    "name": "Shaniwar Wada",
+    "area": "Shaniwar Peth",
+    "city": "Pune",
+    "address": "Shaniwar Wada, Shaniwar Peth, Pune",
+    "lat": 18.519383,
+    "lng": 73.855357,
+    "km_from_centre": 0.18,
+    "osm": "way/1145089204"
+   },
+   {
+    "id": "PNQ-2",
+    "name": "Fergusson College",
+    "area": "Deccan Gymkhana",
+    "city": "Pune",
+    "address": "Fergusson College, Deccan Gymkhana, Pune",
+    "lat": 18.524148,
+    "lng": 73.838592,
+    "km_from_centre": 1.95,
+    "osm": "way/208180365"
+   },
+   {
+    "id": "PNQ-3",
+    "name": "Aga Khan Palace",
+    "area": "Kalyani Nagar",
+    "city": "Pune",
+    "address": "Aga Khan Palace, Kalyani Nagar, Pune",
+    "lat": 18.552329,
+    "lng": 73.901478,
+    "km_from_centre": 5.91,
+    "osm": "way/215998839"
+   },
+   {
+    "id": "PNQ-4",
+    "name": "Pune Railway Station",
+    "area": "Agarkar Nagar",
+    "city": "Pune",
+    "address": "Pune Railway Station, Agarkar Nagar, Pune",
+    "lat": 18.528877,
+    "lng": 73.874415,
+    "km_from_centre": 2.09,
+    "osm": "node/343304315"
+   },
+   {
+    "id": "PNQ-5",
+    "name": "Savitribai Phule Pune University",
+    "area": "Ganeshkhind",
+    "city": "Pune",
+    "address": "Savitribai Phule Pune University, Ganeshkhind, Pune",
+    "lat": 18.552844,
+    "lng": 73.826644,
+    "km_from_centre": 4.8,
+    "osm": "way/995138926"
+   }
+  ]
+ }
+}

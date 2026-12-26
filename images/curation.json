@@ -1,0 +1,338 @@
+{
+ "about": "Photos rejected after a visual review of every downloaded photo (contact sheet), with the reason. scripts/build_image_manifest.py never uses a rejected photo and searches again with the query below. A slot with no accurate photo keeps the styled placeholder: a wrong photo (for example fish on a veg dish) would mislead the user. Reviewed three times (the third for the hotlinked Unsplash photos); the second review rejected the replacements that were still wrong. Fourth review (24 Dec 2026, photo relevance audit): every photo checked again on contact sheets in docs/screenshots/photo-audit; see docs/PHOTO_AUDIT.md.",
+ "reviewed_on": "2026-12-24",
+ "rejected": {
+  "dish/dabeli": {
+   "pixabay:5524488": "street scene, no food",
+   "pixabay:4807317": "chef portrait, no dabeli",
+   "pixabay:1851143": "person eating fries",
+   "pixabay:7864270": "dim sum buns",
+   "pixabay:1281053": "bread loaf",
+   "pixabay:2313462": "bread basket",
+   "unsplash:hNTARYeg6Es": "burgers and fries"
+  },
+  "dish/jeera-rice": {
+   "pixabay:7176354": "rice plants, not a dish",
+   "pixabay:1807547": "people in a field",
+   "pixabay:9939844": "rice field",
+   "pixabay:7286740": "biryani with spices, not jeera rice",
+   "pixabay:7286738": "biryani with spices",
+   "pixabay:7286739": "biryani with spices",
+   "unsplash:-LdilhDx3sk": "raw rice grains",
+   "unsplash:M5hX7319EBA": "raw rice grains",
+   "unsplash:InXOWBFm33I": "plain rice, no cumin",
+   "pixabay:2344157": "turmeric powder",
+   "pixabay:6578507": "raw rice",
+   "pixabay:4096891": "spices only",
+   "pixabay:7249247": "yellow chicken curry: meat on a veg dish",
+   "pixabay:516635": "pasta",
+   "pixabay:8113165": "sushi: fish on a veg dish"
+  },
+  "dish/lemon-rice": {
+   "pixabay:6353898": "salmon fillet: fish on a veg dish",
+   "pixabay:1353598": "sushi: fish on a veg dish",
+   "pixabay:4509961": "poke bowl",
+   "pixabay:2344157": "turmeric powder",
+   "pixabay:2353062": "spice sacks",
+   "pixabay:4240511": "tagged chicken breast: not safe to show for a veg dish",
+   "unsplash:wnIeCBJfUYM": "rice stalks in a field",
+   "unsplash:u8oFTbtcTQM": "orange tomato rice, not lemon rice",
+   "unsplash:rQX9eVpSFz8": "vermicelli, not lemon rice",
+   "pixabay:7176341": "mutton curry: meat on a veg dish",
+   "pixabay:8092512": "biryani, not lemon rice",
+   "pixabay:2408818": "idli sambar, not lemon rice",
+   "unsplash:xRdgM2iqjv8": "meal plate with a dark item that may be meat",
+   "unsplash:wry_Rw9yzOw": "meal plate with a curry that may be meat"
+  },
+  "dish/chicken-kathi-roll": {
+   "pixabay:3467243": "bread buns",
+   "pixabay:2532192": "bread buns",
+   "pixabay:1417494": "cinnamon rolls"
+  },
+  "dish/kung-pao-chicken": {
+   "pixabay:2577183": "bread rolls",
+   "pixabay:8026582": "hamburger",
+   "pixabay:10252400": "Thai basil chicken with a fried egg, not kung pao"
+  },
+  "dish/fruit-custard": {
+   "pixabay:8818055": "custard apple fruit, not the dessert",
+   "pixabay:6964019": "fruit tarts, not custard",
+   "pixabay:1958386": "egg flan on a veg dish",
+   "pixabay:2239377": "strawberry ice cream",
+   "pixabay:2191973": "yogurt parfait",
+   "unsplash:qrDbj7OV2EU": "fruit cake, not custard",
+   "unsplash:xBGoUWfS_tM": "ice cream with berries, not custard"
+  },
+  "dish/masala-dosa": {
+   "pixabay:4096891": "spices only",
+   "pixabay:3856045": "tandoori chicken on a veg dish"
+  },
+  "dish/paneer-butter-masala": {
+   "pixabay:4096891": "spices only",
+   "pixabay:5204352": "bread and butter"
+  },
+  "dish/rogan-josh": {
+   "pixabay:829191": "salad",
+   "pixabay:1868297": "spice market",
+   "pixabay:2105541": "spices only",
+   "pixabay:7249247": "yellow chicken curry, not rogan josh"
+  },
+  "dish/pav-bhaji": {
+   "pixabay:3688452": "green beans",
+   "pixabay:10366227": "fritters",
+   "pixabay:498403": "onion fritters",
+   "unsplash:73L6wSNLpSk": "brown bread, not pav bhaji"
+  },
+  "dish/paneer-biryani": {
+   "pixabay:6950990": "not a biryani",
+   "pixabay:2951094": "assorted bowls, not a biryani",
+   "pixabay:7279394": "paneer tikka, not a biryani",
+   "pixabay:6964062": "vegetable biryani (belongs to veg dum biryani)",
+   "unsplash:3tpobXvtAEw": "biryani pot with no paneer visible"
+  },
+  "dish/dal-makhani": {
+   "pixabay:166985": "raw split peas",
+   "pixabay:1740205": "raw split peas",
+   "pixabay:2362678": "yellow dal tadka, not dal makhani",
+   "pixabay:8991043": "paneer butter masala, not dal makhani",
+   "pixabay:6056720": "thali spread, not dal makhani",
+   "pixabay:6303135": "vada fritters",
+   "unsplash:LKcgdVvioiE": "curry with what looks like egg, on a veg dish"
+  },
+  "dish/sprouts-chaat": {
+   "pixabay:1974762": "pasta salad",
+   "pixabay:1812349": "green salad, not sprouts chaat",
+   "pixabay:3978521": "raw sprouts, not chaat",
+   "pixabay:4827321": "salad with what may be egg, on a veg dish",
+   "pixabay:3100702": "Brussels sprouts",
+   "pixabay:22009": "Brussels sprouts",
+   "unsplash:xGRFiiqhU9o": "plain raw sprouts, not the chaat",
+   "unsplash:8DewHe66IvY": "Asian bean sprouts, not sprouts chaat"
+  },
+  "dish/veg-manchurian": {
+   "pixabay:7025656": "looks like fried chicken on a veg dish",
+   "pixabay:2337313": "tagged chicken manchurian: non-veg on a veg dish",
+   "pixabay:6971355": "tray of several dishes, manchurian unclear",
+   "unsplash:RP9BYtviLUo": "forest, no food",
+   "unsplash:S6WyKp5jdkQ": "cone dosa",
+   "unsplash:FtfxrZ-2vE8": "a crane (bird)",
+   "unsplash:-3VEnM7wRN4": "gobi (cauliflower) manchurian; vetoed by the owner on 25 Dec 2026: the card names Veg Manchurian",
+   "unsplash:csq-x3YSXoo": "gobi (cauliflower) manchurian; vetoed by the owner on 25 Dec 2026: the card names Veg Manchurian",
+   "unsplash:cqo1qQOLTm0": "gobi (cauliflower) manchurian; vetoed by the owner on 25 Dec 2026: the card names Veg Manchurian"
+  },
+  "dish/vada-pav": {
+   "pixabay:6305691": "medu vada, not vada pav",
+   "pixabay:6305689": "medu vada, not vada pav",
+   "pixabay:6305692": "fried balls, no pav",
+   "pixabay:6303135": "parippu vada, no pav",
+   "pixabay:4639839": "beer",
+   "pixabay:577224": "idli vada plate",
+   "unsplash:nNIHe72pa60": "duplicate of the other vada pav photo"
+  },
+  "dish/egg-biryani": {
+   "pixabay:7286738": "spices only",
+   "pixabay:6254861": "egg carton",
+   "unsplash:DIdQP3HUMXQ": "no egg visible; could be a meat biryani"
+  },
+  "dish/veg-hakka-noodles": {
+   "pixabay:2931846": "spaghetti",
+   "pixabay:4773380": "tagged prawns: non-veg on a veg dish",
+   "pixabay:1181189": "raw pasta",
+   "unsplash:lPYwPgQ_gfA": "unclear dish"
+  },
+  "dish/medu-vada": {
+   "pixabay:6305689": "duplicate of photo 1",
+   "pixabay:5080809": "bonda fritters, not medu vada"
+  },
+  "dish/rava-upma": {
+   "unsplash:4ImbfYMax6w": "a building with graffiti",
+   "unsplash:-FiEq-bXZMY": "unverified hotlinked photo (alt: green vegetable)",
+   "pixabay:346483": "buffet tray where a yellow dal dominates",
+   "unsplash:Yp1yvFmTuYk": "plain rice",
+   "unsplash:4fEWyeUuv4c": "curd rice, not upma"
+  },
+  "cuisine/north-indian": {
+   "pixabay:373360": "wheat field",
+   "pixabay:2408818": "idli sambar is South Indian"
+  },
+  "cuisine/seafood": {
+   "pixabay:7201670": "spice powder",
+   "pixabay:1731121": "Malaysian laksa with egg, not Indian seafood",
+   "pixabay:10478947": "Thai-style amok, unclear"
+  },
+  "cuisine/street-food": {
+   "pixabay:3047319": "a man on a chair, no food",
+   "pixabay:4901840": "jalebi: a dessert photo on a non-dessert category"
+  },
+  "interior": {
+   "pixabay:8346641": "liquor bar",
+   "pixabay:6878013": "liquor bar",
+   "pixabay:1845295": "liquor bar",
+   "pixabay:10005922": "glassware bar",
+   "pixabay:498420": "liquor bar",
+   "pixabay:4807317": "Japanese kitchen, not an Indian restaurant",
+   "pixabay:7591296": "Japanese lanterns",
+   "pixabay:7004643": "Japanese lanterns",
+   "pixabay:9826328": "Japanese izakaya bar",
+   "pixabay:6900215": "Christmas decoration",
+   "pixabay:4943028": "a dish, not an interior",
+   "pixabay:4520516": "a cat on a table",
+   "pixabay:2009590": "a food platter, not an interior",
+   "pixabay:1952051": "wine pouring",
+   "pixabay:8470536": "wine glasses",
+   "pixabay:1869656": "cafe counter with cakes on display (food that could contradict a cuisine)",
+   "unsplash:rdjAQGAbLT4": "outdoor anniversary banner, not a restaurant"
+  },
+  "dish/aloo-paratha": {
+   "pixabay:5015066": "rolled wraps, not paratha",
+   "pixabay:2362686": "mostly raita bowls, no paratha visible",
+   "pixabay:2549431": "fruit tarts",
+   "pixabay:597228": "a block of tofu",
+   "unsplash:de8i6v3qsIw": "layered lachha paratha, not a stuffed aloo paratha",
+   "unsplash:t_PP18AmnF8": "a branded ghee jar is the focus"
+  },
+  "dish/bhel-puri": {
+   "pixabay:3003693": "dahi chaat with dumplings, not bhel",
+   "pixabay:74974": "pani puri, not bhel puri"
+  },
+  "dish/butter-chicken": {
+   "pixabay:4472507": "pale yellow korma, not butter chicken",
+   "pixabay:6386360": "green vegetable curry, not butter chicken"
+  },
+  "dish/chettinad-chicken": {
+   "pixabay:4707493": "unclear dry scramble",
+   "pixabay:8326234": "chicken biryani (belongs to Hyderabadi chicken biryani)",
+   "pixabay:4472507": "pale yellow korma; Chettinad is a dark red-brown curry"
+  },
+  "dish/chilli-paneer": {
+   "pixabay:7043102": "green palak gravy, not chilli paneer",
+   "pixabay:8991043": "paneer butter masala, not chilli paneer",
+   "pixabay:2779828": "basket of dried chillies",
+   "unsplash:mil-bxYSstw": "red bell peppers, no dish"
+  },
+  "dish/chocolate-brownie": {
+   "pixabay:756601": "heart-shaped cake, not a brownie",
+   "pixabay:4020342": "birthday cake slice",
+   "pixabay:4020349": "chocolate cake slice",
+   "pixabay:2598970": "sunflower still life"
+  },
+  "dish/crab-masala": {
+   "pixabay:7201666": "fish pieces, not crab",
+   "pixabay:1868297": "spice market",
+   "unsplash:JTTxGQaFZKw": "a greens curry, no crab visible"
+  },
+  "dish/egg-fried-rice": {
+   "pixabay:2371065": "rice with a stir fry that may contain meat"
+  },
+  "dish/grilled-chicken-bowl": {
+   "pixabay:6484336": "seared slices look like fish"
+  },
+  "dish/gulab-jamun": {
+   "pixabay:6371737": "thali with no gulab jamun visible"
+  },
+  "dish/idli-sambar": {
+   "pixabay:7201669": "spread with a possible egg dish on a veg dish"
+  },
+  "dish/millet-khichdi": {
+   "unsplash:K2uum0oLnZ0": "sabudana khichdi, not millet",
+   "unsplash:1ejlPJXlons": "sabudana khichdi, not millet"
+  },
+  "dish/paneer-tikka-salad": {
+   "pixabay:4943028": "looks like a meat kebab on a veg dish",
+   "pixabay:7043069": "kebab rolls that may be meat"
+  },
+  "dish/quinoa-salad": {
+   "pixabay:1334632": "grilled chicken breast on a veg dish"
+  },
+  "dish/rasmalai": {
+   "pixabay:3760549": "unclear white dumplings"
+  },
+  "dish/schezwan-fried-rice": {
+   "pixabay:8113165": "sushi rolls: fish on a veg dish",
+   "pixabay:241051": "egg fried rice: egg on a veg dish",
+   "pixabay:1762493": "egg fried rice: egg on a veg dish",
+   "pixabay:1022674": "plate with fried items that may be meat",
+   "unsplash:rQX9eVpSFz8": "vermicelli"
+  },
+  "dish/veg-thali-coastal": {
+   "pixabay:2731817": "plate with a curry that may be meat, on a veg dish"
+  },
+  "cuisine/chinese": {
+   "pixabay:6971355": "tray of several dishes, unclear",
+   "pixabay:5628035": "noodles drying in a factory"
+  },
+  "cuisine/healthy": {
+   "pixabay:1248955": "raw spinach leaves, an ingredient not a dish",
+   "pixabay:320860": "bowl of tomatoes"
+  },
+  "cuisine/south-indian": {
+   "pixabay:7078451": "aloo paratha, a North Indian dish",
+   "pixabay:7201669": "spread with a possible egg dish"
+  },
+  "dish/hyderabadi-chicken-biryani": {
+   "pixabay:10548776": "mutton biryani pot (belongs to mutton biryani)"
+  },
+  "dish/kadai-paneer": {
+   "pixabay:7279394": "paneer tikka, not kadai paneer",
+   "pixabay:8991043": "paneer butter masala, not kadai paneer",
+   "pixabay:4929034": "paneer tikka skewers, not kadai paneer"
+  },
+  "dish/mutton-biryani": {
+   "pixabay:7176341": "mutton curry spread, not biryani",
+   "pixabay:6964062": "vegetable biryani, not mutton",
+   "pixabay:1427091": "raw meat slices",
+   "unsplash:ysmeQt1dzcw": "the leg piece looks like chicken"
+  },
+  "dish/veg-dum-biryani": {
+   "pixabay:6950994": "belongs to paneer biryani"
+  },
+  "jain/chinese": {
+   "pixabay:7249273": "chicken on rice",
+   "pixabay:4773380": "prawns and onion on noodles",
+   "pixabay:2610863": "bibimbap with a fried egg and carrot",
+   "pixabay:2020287": "sushi with fish and carrot",
+   "pixabay:4638242": "spring onion on the rice",
+   "pixabay:6902996": "a curry with chunks (possibly potato) behind the rice",
+   "pixabay:1583098": "kept in jain/seafood instead (one group per photo)",
+   "unsplash:xmuIgjuQG0M": "a chunky curry (possibly meat) and a salad behind the rice"
+  },
+  "jain/seafood": {
+   "pixabay:427784": "satay, carrot and onion on a rice plate",
+   "pixabay:2376741": "leaf parcels, filling unknown",
+   "pixabay:2376740": "leaf parcels, filling unknown",
+   "pixabay:3481623": "rice cakes: not food a seafood kitchen serves",
+   "pixabay:67411": "kept in jain/chinese instead (one group per photo)",
+   "unsplash:-LdilhDx3sk": "raw uncooked rice grains, not a served dish"
+  }
+ },
+ "queries": {
+  "dish/jeera-rice": "jeera rice",
+  "dish/lemon-rice": "lemon rice south indian",
+  "dish/chicken-kathi-roll": "chicken wrap",
+  "dish/rogan-josh": "mutton curry",
+  "dish/paneer-biryani": "vegetable biryani",
+  "dish/dal-makhani": "black lentil curry",
+  "dish/vada-pav": "vada pav mumbai",
+  "dish/dabeli": "indian street food bun",
+  "interior": "indian restaurant dining tables",
+  "dish/aloo-paratha": "paratha curd",
+  "dish/chettinad-chicken": "chicken curry",
+  "dish/chilli-paneer": "paneer capsicum",
+  "dish/chocolate-brownie": "brownies",
+  "dish/fruit-custard": "fruit cream dessert",
+  "dish/kadai-paneer": "paneer masala",
+  "dish/schezwan-fried-rice": "vegetable fried rice",
+  "dish/sprouts-chaat": "moong sprouts",
+  "dish/veg-manchurian": "veg manchurian",
+  "dish/rava-upma": "rava upma",
+  "cuisine/chinese": "chinese noodles",
+  "cuisine/healthy": "salad bowl",
+  "cuisine/seafood": "fish curry",
+  "cuisine/south-indian": "dosa idli",
+  "cuisine/street-food": "pav bhaji",
+  "dish/bhel-puri": "bhel",
+  "dish/mutton-biryani": "mutton biryani pot",
+  "jain/chinese": "steamed rice bowl",
+  "jain/seafood": "plain white rice"
+ }
+}

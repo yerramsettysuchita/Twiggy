@@ -1,0 +1,1572 @@
+{
+  "queries": [
+    {
+      "q": "biryani",
+      "precision": 0.156,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 8,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R031",
+            "R001",
+            "R085",
+            "R073",
+            "R049"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 13,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [
+            "R074",
+            "R038",
+            "R110",
+            "R098",
+            "R002"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 6,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R009",
+            "R033",
+            "R093",
+            "R105",
+            "R081"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 15,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [
+            "R070",
+            "R058",
+            "R010",
+            "R106",
+            "R118"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 17,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [
+            "R018",
+            "R006",
+            "R072",
+            "R030",
+            "R090"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 7,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R017",
+            "R071",
+            "R089",
+            "R029",
+            "R041"
+          ],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "biriyani",
+      "precision": 0.5,
+      "recall": 0.5,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "briyani",
+      "precision": 0.5,
+      "recall": 0.5,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "chicken biryani",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "veg biryani",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "dosa",
+      "precision": 0.551,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 5,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [
+            "R097",
+            "R025",
+            "R007"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 7,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [
+            "R008",
+            "R038",
+            "R032"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 3,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R021",
+            "R051",
+            "R087"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 6,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [
+            "R035",
+            "R101",
+            "R053",
+            "R041"
+          ],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "dosai",
+      "precision": 0.167,
+      "recall": 0.167,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 2,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 2,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "paneer",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 9,
+          "relevant": 9,
+          "hit": 9,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 10,
+          "relevant": 10,
+          "hit": 10,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 9,
+          "relevant": 9,
+          "hit": 9,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 10,
+          "relevant": 10,
+          "hit": 10,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 11,
+          "relevant": 11,
+          "hit": 11,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 10,
+          "relevant": 10,
+          "hit": 10,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "panner",
+      "precision": 0.0,
+      "recall": 0.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 9,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 10,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 9,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 10,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 11,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 10,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "ice cream",
+      "precision": 0.5,
+      "recall": 0.5,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "desserts",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "sweets",
+      "precision": 0.083,
+      "recall": 0.583,
+      "cities": {
+        "Bengaluru": {
+          "returned": 2,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [
+            "R085",
+            "R091"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 1,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R080"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 2,
+          "wrong": [
+            "R027",
+            "R081"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 1,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R040"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 2,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R006",
+            "R036"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "chinese",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "noodles",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "fried rice",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "manchurian",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "manchuria",
+      "precision": 0.167,
+      "recall": 0.167,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 1,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 1,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "idli",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 2,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 2,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "vada",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 6,
+          "relevant": 6,
+          "hit": 6,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 6,
+          "relevant": 6,
+          "hit": 6,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 6,
+          "relevant": 6,
+          "hit": 6,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "pav bhaji",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 2,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "butter chicken",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 1,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "fish",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 2,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "prawns",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 2,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "gulab jamun",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "gulab jamoon",
+      "precision": 0.5,
+      "recall": 0.5,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 5,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 4,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "chaat",
+      "precision": 0.46,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 2,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R001",
+            "R049"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 8,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [
+            "R092",
+            "R044",
+            "R104"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 2,
+          "relevant": 1,
+          "hit": 1,
+          "wrong": [
+            "R045"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 6,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [
+            "R034"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 5,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [
+            "R048"
+          ],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 1,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [
+            "R023"
+          ],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    },
+    {
+      "q": "thali",
+      "precision": 1.0,
+      "recall": 1.0,
+      "cities": {
+        "Bengaluru": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Mumbai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Delhi": {
+          "returned": 2,
+          "relevant": 2,
+          "hit": 2,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Hyderabad": {
+          "returned": 5,
+          "relevant": 5,
+          "hit": 5,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Chennai": {
+          "returned": 4,
+          "relevant": 4,
+          "hit": 4,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        },
+        "Pune": {
+          "returned": 0,
+          "relevant": 0,
+          "hit": 0,
+          "wrong": [],
+          "dishes": 0,
+          "corrected": null
+        }
+      }
+    }
+  ],
+  "precision": 0.725,
+  "recall": 0.812
+}

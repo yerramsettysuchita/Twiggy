@@ -1,0 +1,607 @@
+{
+ "attribution": "© OpenStreetMap contributors (ODbL)",
+ "fetched": "2026-12-26",
+ "restaurants": {
+  "R001": {
+   "city": "Bengaluru",
+   "locality": "Jogappa Layout",
+   "osm_city": "Bengaluru"
+  },
+  "R002": {
+   "city": "Mumbai",
+   "locality": "Kannamwar Nagar II",
+   "osm_city": "Mumbai"
+  },
+  "R003": {
+   "city": "Delhi",
+   "locality": "Laxmi Bai Nagar",
+   "osm_city": "New Delhi"
+  },
+  "R004": {
+   "city": "Hyderabad",
+   "locality": "Gulzar Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R005": {
+   "city": "Pune",
+   "locality": "Wanawadi",
+   "osm_city": "Pune"
+  },
+  "R006": {
+   "city": "Chennai",
+   "locality": "Ward 172",
+   "osm_city": "Chennai"
+  },
+  "R007": {
+   "city": "Bengaluru",
+   "locality": "Tilak Nagar",
+   "osm_city": "Bengaluru"
+  },
+  "R008": {
+   "city": "Mumbai",
+   "locality": "Versova Koliwada",
+   "osm_city": "Mumbai"
+  },
+  "R009": {
+   "city": "Delhi",
+   "locality": "Mayur Vihar",
+   "osm_city": "Delhi"
+  },
+  "R010": {
+   "city": "Hyderabad",
+   "locality": "Mettuguda",
+   "osm_city": "Hyderabad"
+  },
+  "R011": {
+   "city": "Pune",
+   "locality": "Ganesh Nagar",
+   "osm_city": "Pimpri-Chinchwad"
+  },
+  "R012": {
+   "city": "Chennai",
+   "locality": "Seethakadhi Nagar",
+   "osm_city": "Chennai"
+  },
+  "R013": {
+   "city": "Bengaluru",
+   "locality": "AGS Layout",
+   "osm_city": "Bengaluru"
+  },
+  "R014": {
+   "city": "Mumbai",
+   "locality": "Malpa Dongri",
+   "osm_city": "Mumbai"
+  },
+  "R015": {
+   "city": "Delhi",
+   "locality": "Laxmi Nagar",
+   "osm_city": "Delhi"
+  },
+  "R016": {
+   "city": "Hyderabad",
+   "locality": "Ward 41 Kanchanbagh",
+   "osm_city": "Hyderabad"
+  },
+  "R017": {
+   "city": "Pune",
+   "locality": "Ghorpuri",
+   "osm_city": "Pune"
+  },
+  "R018": {
+   "city": "Chennai",
+   "locality": null,
+   "osm_city": null
+  },
+  "R019": {
+   "city": "Bengaluru",
+   "locality": "Yamalur",
+   "osm_city": "Bengaluru"
+  },
+  "R020": {
+   "city": "Mumbai",
+   "locality": "Dadar Hindu Colony",
+   "osm_city": "Mumbai"
+  },
+  "R021": {
+   "city": "Delhi",
+   "locality": "Dharampura",
+   "osm_city": "Delhi"
+  },
+  "R022": {
+   "city": "Hyderabad",
+   "locality": "Vinayak Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R023": {
+   "city": "Pune",
+   "locality": "Mundhwa",
+   "osm_city": "Pune"
+  },
+  "R024": {
+   "city": "Chennai",
+   "locality": "Secretariat Colony",
+   "osm_city": "Chennai"
+  },
+  "R025": {
+   "city": "Bengaluru",
+   "locality": "L.R. Nagar 2nd Stage",
+   "osm_city": "Bengaluru"
+  },
+  "R026": {
+   "city": "Mumbai",
+   "locality": "Matunga East",
+   "osm_city": "Mumbai"
+  },
+  "R027": {
+   "city": "Delhi",
+   "locality": "Safdarjung",
+   "osm_city": "New Delhi"
+  },
+  "R028": {
+   "city": "Hyderabad",
+   "locality": "LB Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R029": {
+   "city": "Pune",
+   "locality": "Pune Cantonment",
+   "osm_city": "Pune"
+  },
+  "R030": {
+   "city": "Chennai",
+   "locality": null,
+   "osm_city": null
+  },
+  "R031": {
+   "city": "Bengaluru",
+   "locality": "Cholanayakanahalli",
+   "osm_city": "Bengaluru"
+  },
+  "R032": {
+   "city": "Mumbai",
+   "locality": "Land's End",
+   "osm_city": "Mumbai"
+  },
+  "R033": {
+   "city": "Delhi",
+   "locality": "Paharganj",
+   "osm_city": "Delhi"
+  },
+  "R034": {
+   "city": "Hyderabad",
+   "locality": "Ward 21 Kothapet",
+   "osm_city": "Hyderabad"
+  },
+  "R035": {
+   "city": "Pune",
+   "locality": "Shivajinagar",
+   "osm_city": "Pune"
+  },
+  "R036": {
+   "city": "Chennai",
+   "locality": "Kathivakkam",
+   "osm_city": "Chennai Metropolitan Area"
+  },
+  "R037": {
+   "city": "Bengaluru",
+   "locality": "Bangarappa Nagara",
+   "osm_city": "Bengaluru"
+  },
+  "R038": {
+   "city": "Mumbai",
+   "locality": "Anushakti Nagar",
+   "osm_city": "Mumbai"
+  },
+  "R039": {
+   "city": "Delhi",
+   "locality": "Bhajanpura",
+   "osm_city": "Delhi"
+  },
+  "R040": {
+   "city": "Hyderabad",
+   "locality": "Venkateswara Colony",
+   "osm_city": "Hyderabad"
+  },
+  "R041": {
+   "city": "Pune",
+   "locality": null,
+   "osm_city": "Pune District"
+  },
+  "R042": {
+   "city": "Chennai",
+   "locality": "Raj Bhavan",
+   "osm_city": "Chennai"
+  },
+  "R043": {
+   "city": "Bengaluru",
+   "locality": "Munirangappa Layout",
+   "osm_city": "Bengaluru"
+  },
+  "R044": {
+   "city": "Mumbai",
+   "locality": "P&T Colony",
+   "osm_city": "Mumbai"
+  },
+  "R045": {
+   "city": "Delhi",
+   "locality": "Central",
+   "osm_city": "Delhi"
+  },
+  "R046": {
+   "city": "Hyderabad",
+   "locality": "Ward 72 Asif Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R047": {
+   "city": "Pune",
+   "locality": "Marutrao Gaikwad nagar",
+   "osm_city": "Pune"
+  },
+  "R048": {
+   "city": "Chennai",
+   "locality": "Ward 11",
+   "osm_city": "Chennai"
+  },
+  "R049": {
+   "city": "Bengaluru",
+   "locality": "Nagarbhavi 5th Block",
+   "osm_city": "Bengaluru"
+  },
+  "R050": {
+   "city": "Mumbai",
+   "locality": "Chembur Colony",
+   "osm_city": "Mumbai"
+  },
+  "R051": {
+   "city": "Delhi",
+   "locality": "Karol Bagh",
+   "osm_city": "Delhi"
+  },
+  "R052": {
+   "city": "Hyderabad",
+   "locality": "Nabi Kareem Colony",
+   "osm_city": "Hyderabad"
+  },
+  "R053": {
+   "city": "Pune",
+   "locality": "Pimple Gurav",
+   "osm_city": "Pimpri-Chinchwad"
+  },
+  "R054": {
+   "city": "Chennai",
+   "locality": "Chepauk",
+   "osm_city": "Chennai"
+  },
+  "R055": {
+   "city": "Bengaluru",
+   "locality": "Peenya",
+   "osm_city": "Bengaluru"
+  },
+  "R056": {
+   "city": "Mumbai",
+   "locality": "N Ward",
+   "osm_city": "Mumbai"
+  },
+  "R057": {
+   "city": "Delhi",
+   "locality": "DTC Colony",
+   "osm_city": "Delhi"
+  },
+  "R058": {
+   "city": "Hyderabad",
+   "locality": "Vengal Rao Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R059": {
+   "city": "Pune",
+   "locality": "Manik Baug",
+   "osm_city": "Pune District"
+  },
+  "R060": {
+   "city": "Chennai",
+   "locality": "Shastri Nagar",
+   "osm_city": "Chennai"
+  },
+  "R061": {
+   "city": "Bengaluru",
+   "locality": "GKW Layout",
+   "osm_city": "Bengaluru"
+  },
+  "R062": {
+   "city": "Mumbai",
+   "locality": "Kamani",
+   "osm_city": "Mumbai"
+  },
+  "R063": {
+   "city": "Delhi",
+   "locality": null,
+   "osm_city": "Delhi Cantonment"
+  },
+  "R064": {
+   "city": "Hyderabad",
+   "locality": "Lingojiguda",
+   "osm_city": "Hyderabad"
+  },
+  "R065": {
+   "city": "Pune",
+   "locality": "Krushna Nagar",
+   "osm_city": "Pune"
+  },
+  "R066": {
+   "city": "Chennai",
+   "locality": "Mattankuppam",
+   "osm_city": "Chennai"
+  },
+  "R067": {
+   "city": "Bengaluru",
+   "locality": "HSR Layout",
+   "osm_city": "Bengaluru"
+  },
+  "R068": {
+   "city": "Mumbai",
+   "locality": "Mahul",
+   "osm_city": "Mumbai"
+  },
+  "R069": {
+   "city": "Delhi",
+   "locality": "Central Vista",
+   "osm_city": "New Delhi"
+  },
+  "R070": {
+   "city": "Hyderabad",
+   "locality": "Vivekananda Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R071": {
+   "city": "Pune",
+   "locality": "Keshav Nagar",
+   "osm_city": "Pune"
+  },
+  "R072": {
+   "city": "Chennai",
+   "locality": "Ward 170",
+   "osm_city": "Chennai"
+  },
+  "R073": {
+   "city": "Bengaluru",
+   "locality": "Pattabhirama Nagara",
+   "osm_city": "Bengaluru"
+  },
+  "R074": {
+   "city": "Mumbai",
+   "locality": "Chimbai Village",
+   "osm_city": "Mumbai"
+  },
+  "R075": {
+   "city": "Delhi",
+   "locality": "Kidwai Nagar",
+   "osm_city": "New Delhi"
+  },
+  "R076": {
+   "city": "Hyderabad",
+   "locality": "Gemini Colony",
+   "osm_city": "Hyderabad"
+  },
+  "R077": {
+   "city": "Pune",
+   "locality": "Fatima Nagar",
+   "osm_city": "Pune"
+  },
+  "R078": {
+   "city": "Chennai",
+   "locality": "Ward 61",
+   "osm_city": "Chennai"
+  },
+  "R079": {
+   "city": "Bengaluru",
+   "locality": "Kempapura",
+   "osm_city": "Bengaluru"
+  },
+  "R080": {
+   "city": "Mumbai",
+   "locality": "Sangam Nagar",
+   "osm_city": "Mumbai"
+  },
+  "R081": {
+   "city": "Delhi",
+   "locality": "Pandara Park",
+   "osm_city": "New Delhi"
+  },
+  "R082": {
+   "city": "Hyderabad",
+   "locality": "Fateh Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R083": {
+   "city": "Pune",
+   "locality": "Bavdhan",
+   "osm_city": "Pune"
+  },
+  "R084": {
+   "city": "Chennai",
+   "locality": null,
+   "osm_city": null
+  },
+  "R085": {
+   "city": "Bengaluru",
+   "locality": "Madhav Nagar",
+   "osm_city": "Bengaluru"
+  },
+  "R086": {
+   "city": "Mumbai",
+   "locality": "Subhash Nagar",
+   "osm_city": "Mumbai"
+  },
+  "R087": {
+   "city": "Delhi",
+   "locality": "Shahdara South",
+   "osm_city": "Delhi"
+  },
+  "R088": {
+   "city": "Hyderabad",
+   "locality": "Dharmapuri Colony",
+   "osm_city": "Hyderabad"
+  },
+  "R089": {
+   "city": "Pune",
+   "locality": "Guruwar Peth",
+   "osm_city": "Pune"
+  },
+  "R090": {
+   "city": "Chennai",
+   "locality": "Mattankuppam",
+   "osm_city": "Chennai"
+  },
+  "R091": {
+   "city": "Bengaluru",
+   "locality": "Ashoka Nagara",
+   "osm_city": "Bengaluru"
+  },
+  "R092": {
+   "city": "Mumbai",
+   "locality": "Kamaraj Nagar",
+   "osm_city": "Mumbai"
+  },
+  "R093": {
+   "city": "Delhi",
+   "locality": "New Lahore Mohalla",
+   "osm_city": "Delhi"
+  },
+  "R094": {
+   "city": "Hyderabad",
+   "locality": "Happy Homes Colony",
+   "osm_city": "Hyderabad"
+  },
+  "R095": {
+   "city": "Pune",
+   "locality": "Gold Ember Society",
+   "osm_city": "Pune District"
+  },
+  "R096": {
+   "city": "Chennai",
+   "locality": "K Block",
+   "osm_city": "Chennai"
+  },
+  "R097": {
+   "city": "Bengaluru",
+   "locality": "Telecom Layout",
+   "osm_city": "Bengaluru"
+  },
+  "R098": {
+   "city": "Mumbai",
+   "locality": "Trombay Koliwada",
+   "osm_city": "Mumbai"
+  },
+  "R099": {
+   "city": "Delhi",
+   "locality": "Pusa",
+   "osm_city": "Delhi"
+  },
+  "R100": {
+   "city": "Hyderabad",
+   "locality": "Rahimpura",
+   "osm_city": "Hyderabad"
+  },
+  "R101": {
+   "city": "Pune",
+   "locality": null,
+   "osm_city": "Pimpri-Chinchwad"
+  },
+  "R102": {
+   "city": "Chennai",
+   "locality": "Santhome",
+   "osm_city": "Chennai"
+  },
+  "R103": {
+   "city": "Bengaluru",
+   "locality": "Rustum Bagh",
+   "osm_city": "Bengaluru"
+  },
+  "R104": {
+   "city": "Mumbai",
+   "locality": "Mahul",
+   "osm_city": "Mumbai"
+  },
+  "R105": {
+   "city": "Delhi",
+   "locality": "Civil Lines",
+   "osm_city": "Delhi"
+  },
+  "R106": {
+   "city": "Hyderabad",
+   "locality": "Addagutta",
+   "osm_city": "Medchal–Malkajgiri"
+  },
+  "R107": {
+   "city": "Pune",
+   "locality": "Sahakar Nagar",
+   "osm_city": "Pune"
+  },
+  "R108": {
+   "city": "Chennai",
+   "locality": "Ward 174",
+   "osm_city": "Chennai"
+  },
+  "R109": {
+   "city": "Bengaluru",
+   "locality": "Sindhi Colony",
+   "osm_city": "Bengaluru"
+  },
+  "R110": {
+   "city": "Mumbai",
+   "locality": "Indira Nagar",
+   "osm_city": "Mumbai"
+  },
+  "R111": {
+   "city": "Delhi",
+   "locality": "Dhaula Kuan",
+   "osm_city": "Delhi Cantonment"
+  },
+  "R112": {
+   "city": "Hyderabad",
+   "locality": "SR Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R113": {
+   "city": "Pune",
+   "locality": "Mundhwa",
+   "osm_city": "Pune"
+  },
+  "R114": {
+   "city": "Chennai",
+   "locality": "Ward 136",
+   "osm_city": "Chennai"
+  },
+  "R115": {
+   "city": "Bengaluru",
+   "locality": "Somasundarapalya",
+   "osm_city": "Bengaluru"
+  },
+  "R116": {
+   "city": "Mumbai",
+   "locality": "Adarsh Nagar",
+   "osm_city": "Mumbai"
+  },
+  "R117": {
+   "city": "Delhi",
+   "locality": "Asian Games Village",
+   "osm_city": "Delhi"
+  },
+  "R118": {
+   "city": "Hyderabad",
+   "locality": "Ward 115 Balaji Nagar",
+   "osm_city": "Hyderabad"
+  },
+  "R119": {
+   "city": "Pune",
+   "locality": "Vadgaon Budruk",
+   "osm_city": "Pune District"
+  },
+  "R120": {
+   "city": "Chennai",
+   "locality": "Tirumurthy Nagar",
+   "osm_city": "Chennai"
+  }
+ },
+ "source": "OpenStreetMap Nominatim reverse geocoding of the dataset coordinates (zoom 16)"
+}

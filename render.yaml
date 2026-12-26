@@ -1,0 +1,63 @@
+# Render Blueprint: one Docker web service for the backend. Secrets are set in the Render dashboard
+# (sync: false = Render asks for the value; nothing secret is stored in this file).
+services:
+  - type: web
+    name: twiggy-backend
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    autoDeploy: false
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: TRUSTED_PROXY_HOPS
+        value: "1"
+      - key: AUTO_SEED
+        value: "false"          # the start command already migrates and seeds once
+      - key: LLM_PROVIDER_ORDER
+        value: groq,anthropic,openrouter   # Groq free quota, then Claude Haiku 5.5, OpenRouter as the emergency reserve
+      - key: LLM_MODEL_PRIMARY
+        value: openai/gpt-oss-120b
+      - key: LLM_MODEL_FALLBACK
+        value: claude-haiku-5-5
+      - key: LLM_DAILY_BUDGET_USD
+        value: "0.30"           # Claude Haiku 5.5 spend per India day: about 300 Genie turns at $0.0009 a turn
+      - key: WEATHER_LIVE
+        value: "true"           # Open-Meteo (free, no key) only OFFERS rain mode; the user turns it on. Cached per area.
+      - key: DATABASE_URL
+        sync: false             # Neon pooled URL of the main branch
+      - key: JWT_OR_TOKEN_PEPPER
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: FRONTEND_ORIGIN
+        sync: false             # e.g. https://twiggy-genie.vercel.app,http://localhost:3000
+      - key: BACKEND_PUBLIC_URL
+        sync: false             # e.g. https://twiggy-backend.onrender.com
+      - key: MCP_ALLOWED_HOSTS
+        value: localhost,127.0.0.1
+      - key: BREVO_API_KEY
+        sync: false
+      - key: BREVO_SENDER_EMAIL
+        sync: false
+      - key: VAPID_PUBLIC_KEY
+        sync: false
+      - key: VAPID_PRIVATE_KEY
+        sync: false
+      - key: VAPID_SUBJECT
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false             # rzp_test_ only
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: NOMINATIM_USER_AGENT
+        sync: false             # e.g. Twiggy/1.0 (https://<your Vercel URL>): street-level address search

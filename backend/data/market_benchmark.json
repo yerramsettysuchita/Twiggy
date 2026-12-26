@@ -1,0 +1,34 @@
+{
+  "status": "not_collected",
+  "about": "Aggregate market benchmark for Twiggy's honest-bill comparison. Collected OFFLINE only by scripts/build_market_benchmark.py (Addendum 5); never fetched at runtime. Aggregates only: no restaurant names, images or copied text.",
+  "collected_on": null,
+  "method": "Not collected yet (ANAKIN_API_KEY not set). Until it is, the manual fallback below is used: per-order platform fees reported in public news coverage, cited. Delivery, packaging, surge and rain fees vary by order and are not counted, so the comparison understates what typical apps add.",
+  "cities": {},
+  "manual_fallback": {
+    "as_of": "2026-03-24",
+    "label": "approximate, reported on 24 Mar 2026",
+    "platform_fee_inr_customer_pays": {"swiggy": 17.58, "zomato": 17.58},
+    "notes": [
+      "Zomato raised its platform fee to Rs 14.90 per order before GST (from Rs 12.50) on 20 Mar 2026; with 18% GST the customer pays about Rs 17.58.",
+      "Swiggy raised its platform fee to Rs 17.58 per order including GST (from Rs 14.99) on 24 Mar 2026.",
+      "Platform fees were Rs 2 per order in April 2023 and rose in several steps through 2024 and 2025."
+    ],
+    "typical_platform_fee_inr": 17.58,
+    "sources": [
+      {"publisher": "Business Today", "date": "2026-03-20", "title": "More woes for food lovers as Zomato hikes platform fee",
+       "url": "https://www.businesstoday.in/technology/story/zomato-hikes-platform-fee-to-rs-15-per-order-521610-2026-03-20"},
+      {"publisher": "Business Today", "date": "2026-03-24", "title": "Swiggy hikes platform fee to Rs 17.58 per order, follows Zomato's recent increase",
+       "url": "https://www.businesstoday.in/technology/story/swiggy-hikes-platform-fee-to-rs-1758-per-order-follows-zomatos-recent-increase-522031-2026-03-24"},
+      {"publisher": "YourStory", "date": "2026-03", "title": "Platform fee creeps up again as Zomato and Swiggy test the market's price sensitivity",
+       "url": "https://yourstory.com/2026/03/platform-fee-creeps-up-again-zomato-swiggy-test-market-price-sensitivity"},
+      {"publisher": "exchange4media", "date": "2026-03", "title": "Swiggy and Zomato face online backlash over platform fee hikes",
+       "url": "https://www.exchange4media.com/trends-watch-news/swiggy-and-zomato-face-online-backlash-over-platform-fee-hikes-153232.html"},
+      {"publisher": "Inc42", "date": "2026-03", "title": "Swiggy Raises Platform Fee to Rs 17.58 After Zomato's Hike",
+       "url": "https://inc42.com/buzz/swiggy-raises-platform-fee-to-%e2%82%b917-58-after-zomatos-hike/"},
+      {"publisher": "Inc42", "date": "2026-03-20", "title": "Zomato Hikes Platform Fees By 20% To Rs 14.9",
+       "url": "https://inc42.com/buzz/zomato-hikes-platform-fees-by-20-to-%E2%82%B914-9/"},
+      {"publisher": "Inc42", "date": null, "title": "Platform Fee Dependency: How Long Can Swiggy, Zomato Flex Their Pricing Power? (fee history)",
+       "url": "https://inc42.com/features/higher-platform-fees-swiggy-zomato-flex-pricing-power/"}
+    ]
+  }
+}
