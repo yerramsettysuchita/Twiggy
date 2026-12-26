@@ -1,0 +1,14 @@
+# Runtime
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30,<2.1
+alembic>=1.13
+pydantic>=2.7,<3
+pydantic-settings>=2.3
+argon2-cffi>=23.1
+psycopg[binary]>=3.1
+httpx>=0.27
+anthropic>=2.25,<3     # official Anthropic SDK: Claude Haiku 5.5, Genie's last LLM fallback
+mcp>=2.4,<3            # official MCP Python SDK (Streamable HTTP server at /mcp)
+cryptography>=42       # VAPID key generation for web push (scripts/generate_vapid_keys.py)
+pywebpush>=2.0,<3      # sends web push (RFC 8291 encryption + VAPID); only when VAPID keys are set

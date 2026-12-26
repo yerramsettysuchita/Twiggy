@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.2
+# Only for scripts/build_image_manifest.py (resizing to WebP and JPG)
+pillow>=10.3
+# Property tests for the confirmation gate (tests/test_confirmation_properties.py)
+hypothesis>=6.100,<7

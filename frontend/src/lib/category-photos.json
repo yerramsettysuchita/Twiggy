@@ -1,0 +1,180 @@
+{
+  "_about": "Home carousel tiles (round 2, 25 Dec 2026): one reviewed photo per base dish, picked by eye from the contact sheet for a top-down plated look. The tile shows a dish that is safe for the user (the server's category bases); scripts/check_photos.py rule 11 checks every slot is a reviewed photo of that very dish. `categories` mirrors backend/app/services/categories.py (ids and labels, for prerendered page titles); tests/test_categories.py fails if they drift.",
+  "categories": [
+    {
+      "id": "biryani",
+      "label": "Biryani"
+    },
+    {
+      "id": "dosa",
+      "label": "Dosa"
+    },
+    {
+      "id": "north-indian",
+      "label": "North Indian"
+    },
+    {
+      "id": "chinese",
+      "label": "Chinese"
+    },
+    {
+      "id": "idli",
+      "label": "Idli"
+    },
+    {
+      "id": "paneer",
+      "label": "Paneer"
+    },
+    {
+      "id": "chaat",
+      "label": "Chaat"
+    },
+    {
+      "id": "thali",
+      "label": "Thali"
+    },
+    {
+      "id": "paratha",
+      "label": "Paratha"
+    },
+    {
+      "id": "noodles",
+      "label": "Noodles"
+    },
+    {
+      "id": "fried-rice",
+      "label": "Fried rice"
+    },
+    {
+      "id": "chole-bhature",
+      "label": "Chole bhature"
+    },
+    {
+      "id": "vada",
+      "label": "Vada"
+    },
+    {
+      "id": "pav-bhaji",
+      "label": "Pav bhaji"
+    },
+    {
+      "id": "street-food",
+      "label": "Street food"
+    },
+    {
+      "id": "south-indian",
+      "label": "South Indian"
+    },
+    {
+      "id": "rolls",
+      "label": "Rolls"
+    },
+    {
+      "id": "chicken",
+      "label": "Chicken"
+    },
+    {
+      "id": "mutton",
+      "label": "Mutton"
+    },
+    {
+      "id": "seafood",
+      "label": "Fish & seafood"
+    },
+    {
+      "id": "egg",
+      "label": "Egg"
+    },
+    {
+      "id": "dal",
+      "label": "Dal"
+    },
+    {
+      "id": "rice",
+      "label": "Rice"
+    },
+    {
+      "id": "upma",
+      "label": "Upma"
+    },
+    {
+      "id": "khichdi",
+      "label": "Khichdi"
+    },
+    {
+      "id": "salads",
+      "label": "Salads"
+    },
+    {
+      "id": "healthy",
+      "label": "Healthy"
+    },
+    {
+      "id": "desserts",
+      "label": "Desserts"
+    },
+    {
+      "id": "gulab-jamun",
+      "label": "Gulab jamun"
+    },
+    {
+      "id": "rasmalai",
+      "label": "Rasmalai"
+    },
+    {
+      "id": "brownies",
+      "label": "Brownies"
+    },
+    {
+      "id": "indian-sweets",
+      "label": "Indian sweets"
+    }
+  ],
+  "tile_photos": {
+    "Veg Dum Biryani": "dish/veg-dum-biryani:0",
+    "Hyderabadi Chicken Biryani": "dish/hyderabadi-chicken-biryani:0",
+    "Paneer Biryani": "dish/paneer-biryani:0",
+    "Egg Biryani": "dish/egg-biryani:0",
+    "Mutton Biryani": "dish/mutton-biryani:0",
+    "Masala Dosa": "dish/masala-dosa:2",
+    "Mysore Masala Dosa": "dish/mysore-masala-dosa:0",
+    "Butter Chicken": "dish/butter-chicken:1",
+    "Paneer Butter Masala": "dish/paneer-butter-masala:1",
+    "Dal Makhani": "dish/dal-makhani:0",
+    "Kadai Paneer": "dish/kadai-paneer:0",
+    "Chole Bhature": "dish/chole-bhature:1",
+    "Aloo Paratha": "dish/aloo-paratha:0",
+    "Rogan Josh": "dish/rogan-josh:1",
+    "Jeera Rice": "dish/jeera-rice:0",
+    "Chilli Paneer": "dish/chilli-paneer:0",
+    "Kung Pao Chicken": "dish/kung-pao-chicken:1",
+    "Veg Hakka Noodles": "dish/veg-hakka-noodles:0",
+    "Schezwan Fried Rice": "dish/schezwan-fried-rice:0",
+    "Egg Fried Rice": "dish/egg-fried-rice:0",
+    "Idli Sambar": "dish/idli-sambar:0",
+    "Paneer Tikka Salad": "dish/paneer-tikka-salad:1",
+    "Bhel Puri": "dish/bhel-puri:2",
+    "Pani Puri": "dish/pani-puri:2",
+    "Sprouts Chaat": "dish/sprouts-chaat:0",
+    "Veg Thali (Coastal)": "dish/veg-thali-coastal:1",
+    "Medu Vada": "dish/medu-vada:0",
+    "Pav Bhaji": "dish/pav-bhaji:0",
+    "Vada Pav": "dish/vada-pav:0",
+    "Dabeli": "dish/dabeli:1",
+    "Chicken Kathi Roll": "dish/chicken-kathi-roll:2",
+    "Rava Upma": "dish/rava-upma:0",
+    "Lemon Rice": "dish/lemon-rice:0",
+    "Chettinad Chicken": "dish/chettinad-chicken:0",
+    "Grilled Chicken Bowl": "dish/grilled-chicken-bowl:2",
+    "Prawn Curry": "dish/prawn-curry:1",
+    "Fish Fry": "dish/fish-fry:1",
+    "Crab Masala": "dish/crab-masala:1",
+    "Millet Khichdi": "dish/millet-khichdi:0",
+    "Quinoa Salad": "dish/quinoa-salad:1",
+    "Chocolate Brownie": "dish/chocolate-brownie:0",
+    "Gulab Jamun": "dish/gulab-jamun:2",
+    "Rasmalai": "dish/rasmalai:1",
+    "Fruit Custard": "dish/fruit-custard:0",
+    "Peanut Chikki": "dish/peanut-chikki:2"
+  }
+}

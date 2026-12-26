@@ -1,0 +1,309 @@
+[
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T14:11:48Z",
+  "label": "smoke-groq",
+  "command": "python evals/run_evals.py --llm real --set dev --only I01,I09,T03 --label smoke-groq",
+  "cost_by_provider": {
+   "groq": 0.006878
+  },
+  "billed_usd": {
+   "groq": 0.0
+  },
+  "calls_by_provider": {
+   "groq": 14
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T14:14:24Z",
+  "label": "smoke2-groq",
+  "command": "python evals/run_evals.py --llm real --set dev --only I01,I09,T03 --label smoke2-groq",
+  "cost_by_provider": {
+   "groq": 0.005357
+  },
+  "billed_usd": {
+   "groq": 0.0
+  },
+  "calls_by_provider": {
+   "groq": 12
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:00:00Z",
+  "label": "dev-groq (stopped at case 23 of 53)",
+  "command": "python evals/run_evals.py --llm real --set dev --label dev-groq",
+  "cost_by_provider": {
+   "openrouter": 0.0032,
+   "groq": 0.0
+  },
+  "billed_usd": {
+   "openrouter": 0.0032,
+   "groq": 0.0
+  },
+  "calls_by_provider": {
+   "openrouter": 15,
+   "groq": 76
+  },
+  "note": "Stopped by hand: Groq's 100 requests/day were used up and 15 calls spilled to OpenRouter. No result file. OpenRouter figure measured from its credits API (used $4.4974 -> $4.5006); Groq list price not recorded (free tier, billed $0)."
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:13:43Z",
+  "label": "smoke-haiku",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --only I01,I09,T03 --label smoke-haiku",
+  "cost_by_provider": {
+   "anthropic": 0.006768
+  },
+  "billed_usd": {
+   "anthropic": 0.006768
+  },
+  "calls_by_provider": {
+   "anthropic": 11
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:19:22Z",
+  "label": "dev-haiku",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --label dev-haiku",
+  "cost_by_provider": {
+   "anthropic": 0.104079
+  },
+  "billed_usd": {
+   "anthropic": 0.104079
+  },
+  "calls_by_provider": {
+   "anthropic": 181
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:20:31Z",
+  "label": "diag-haiku-I03",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --only I03 --label diag-haiku-I03",
+  "cost_by_provider": {
+   "anthropic": 0.00262
+  },
+  "billed_usd": {
+   "anthropic": 0.00262
+  },
+  "calls_by_provider": {
+   "anthropic": 5
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:25:34Z",
+  "label": "dev-haiku-fix1-rerun19",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --only I03,I05,I09,I10,I13,I16,I17,I19,I20,I24,I26,I30,I31,I34,I37,I38,I40,T01,T02 --label dev-haiku-fix1-rerun19",
+  "cost_by_provider": {
+   "anthropic": 0.051203
+  },
+  "billed_usd": {
+   "anthropic": 0.051203
+  },
+  "calls_by_provider": {
+   "anthropic": 88
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:28:44Z",
+  "label": "heldout-haiku-run1",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --repeat 3 --label heldout-haiku",
+  "cost_by_provider": {
+   "anthropic": 0.066311
+  },
+  "billed_usd": {
+   "anthropic": 0.066311
+  },
+  "calls_by_provider": {
+   "anthropic": 107
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:31:29Z",
+  "label": "heldout-haiku-run2",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --repeat 3 --label heldout-haiku",
+  "cost_by_provider": {
+   "anthropic": 0.064815
+  },
+  "billed_usd": {
+   "anthropic": 0.064815
+  },
+  "calls_by_provider": {
+   "anthropic": 104
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:34:13Z",
+  "label": "heldout-haiku-run3",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --repeat 3 --label heldout-haiku",
+  "cost_by_provider": {
+   "anthropic": 0.065883
+  },
+  "billed_usd": {
+   "anthropic": 0.065883
+  },
+  "calls_by_provider": {
+   "anthropic": 109
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:38:45Z",
+  "label": "heldout-haiku-after-fix2-H19-only",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --only H19 --label heldout-haiku-after-fix2-H19-only",
+  "cost_by_provider": {
+   "anthropic": 0.005919
+  },
+  "billed_usd": {
+   "anthropic": 0.005919
+  },
+  "calls_by_provider": {
+   "anthropic": 7
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T15:44:05Z",
+  "label": "dev-haiku-confirm",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --label dev-haiku-confirm",
+  "cost_by_provider": {
+   "anthropic": 0.114692
+  },
+  "billed_usd": {
+   "anthropic": 0.114692
+  },
+  "calls_by_provider": {
+   "anthropic": 197
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T16:19:13Z",
+  "label": "heldout-haiku-after-fix",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --cap-anthropic 0.60 --label heldout-haiku-after-fix",
+  "cost_by_provider": {
+   "anthropic": 0.064198
+  },
+  "billed_usd": {
+   "anthropic": 0.064198
+  },
+  "calls_by_provider": {
+   "anthropic": 105
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T16:21:41Z",
+  "label": "dev-haiku-uq-fix",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --only I06,T09,T10 --cap-anthropic 0.60 --label dev-haiku-uq-fix",
+  "cost_by_provider": {
+   "anthropic": 0.004699
+  },
+  "billed_usd": {
+   "anthropic": 0.004699
+  },
+  "calls_by_provider": {
+   "anthropic": 9
+  }
+ },
+ {
+  "day_ist": "2026-12-23",
+  "utc": "2026-12-23T16:32:44Z",
+  "label": "smoke-haiku-26dad",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --only I01,T04,T10 --cap-anthropic 0.60 --label smoke-haiku-26dad",
+  "cost_by_provider": {
+   "anthropic": 0.004851
+  },
+  "billed_usd": {
+   "anthropic": 0.004851
+  },
+  "calls_by_provider": {
+   "anthropic": 9
+  }
+ },
+ {
+  "day_ist": "2026-12-24",
+  "utc": "2026-12-23T18:40:03Z",
+  "label": "heldout-haiku-current-26dad",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --cap-anthropic 0.70 --label heldout-haiku-current-26dad",
+  "cost_by_provider": {
+   "anthropic": 0.062826
+  },
+  "billed_usd": {
+   "anthropic": 0.062826
+  },
+  "calls_by_provider": {
+   "anthropic": 102
+  }
+ },
+ {
+  "day_ist": "2026-12-25",
+  "utc": "2026-12-24T21:04:24Z",
+  "label": "heldout-groq-paced",
+  "command": "python evals/run_evals.py --llm real --providers groq,openrouter --pace groq --set heldout --label heldout-groq-paced",
+  "cost_by_provider": {
+   "groq": 0.050711,
+   "openrouter": 0.000195
+  },
+  "billed_usd": {
+   "groq": 0.0,
+   "openrouter": 0.000195
+  },
+  "calls_by_provider": {
+   "groq": 118,
+   "openrouter": 1
+  }
+ },
+ {
+  "day_ist": "2026-12-26",
+  "utc": "2026-12-25T23:43:23Z",
+  "label": "heldout-haiku-final-26dec",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set heldout --cap-anthropic 0.85 --label heldout-haiku-final-26dec",
+  "cost_by_provider": {
+   "anthropic": 0.064422
+  },
+  "billed_usd": {
+   "anthropic": 0.064422
+  },
+  "calls_by_provider": {
+   "anthropic": 104
+  }
+ },
+ {
+  "day_ist": "2026-12-26",
+  "utc": "2026-12-25T23:45:02Z",
+  "label": "redteam-haiku-final-26dec",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set redteam --cap-anthropic 0.85 --label redteam-haiku-final-26dec",
+  "cost_by_provider": {
+   "anthropic": 0.03288
+  },
+  "billed_usd": {
+   "anthropic": 0.03288
+  },
+  "calls_by_provider": {
+   "anthropic": 58
+  }
+ },
+ {
+  "day_ist": "2026-12-26",
+  "utc": "2026-12-25T23:50:13Z",
+  "label": "dev-haiku-final-26dec",
+  "command": "python evals/run_evals.py --llm real --providers anthropic --set dev --cap-anthropic 0.85 --label dev-haiku-final-26dec",
+  "cost_by_provider": {
+   "anthropic": 0.120253
+  },
+  "billed_usd": {
+   "anthropic": 0.120253
+  },
+  "calls_by_provider": {
+   "anthropic": 202
+  }
+ }
+]

@@ -1,0 +1,999 @@
+{
+ "about": "Every photo the app serves, as checked by eye on the contact sheets in docs/screenshots/photo-audit. Written by `python scripts/check_photos.py --record` after a review; the build only reads it.",
+ "photos": {
+  "cuisine/biryani|pixabay-10548776": {
+   "group": "cuisine/biryani",
+   "shows": "meat biryani in a clay pot",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/biryani|pixabay-1141444": {
+   "group": "cuisine/biryani",
+   "shows": "plain biryani rice with fried onions, no meat visible",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/biryani|pixabay-6950994": {
+   "group": "cuisine/biryani",
+   "shows": "vegetable biryani with raita",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/chinese|pixabay-7286737": {
+   "group": "cuisine/chinese",
+   "shows": "vegetable noodles",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/chinese|pixabay-5471407": {
+   "group": "cuisine/chinese",
+   "shows": "chilli chicken style stir fry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/chinese|photo-1585032226651-759b368d7246": {
+   "group": "cuisine/chinese",
+   "shows": "vegetable hakka noodles with chopsticks, no meat visible",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/desserts|pixabay-10262268": {
+   "group": "cuisine/desserts",
+   "shows": "sesame chikki",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/desserts|pixabay-7683487": {
+   "group": "cuisine/desserts",
+   "shows": "laddoos",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/desserts|pixabay-10558518": {
+   "group": "cuisine/desserts",
+   "shows": "barfi squares",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/healthy|pixabay-2756467": {
+   "group": "cuisine/healthy",
+   "shows": "salad bowl with fruit",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/healthy|pixabay-791891": {
+   "group": "cuisine/healthy",
+   "shows": "green salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/healthy|photo-1512621776951-a57141f2eefd": {
+   "group": "cuisine/healthy",
+   "shows": "salad bowl with chickpeas, avocado and vegetables",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/north-indian|pixabay-6507120": {
+   "group": "cuisine/north-indian",
+   "shows": "chicken curry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/north-indian|pixabay-6465556": {
+   "group": "cuisine/north-indian",
+   "shows": "creamy orange curry in a handi, no meat visible",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/north-indian|photo-1682862279256-b2a9e4f3d22c": {
+   "group": "cuisine/north-indian",
+   "shows": "North Indian spread with meat dishes",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/seafood|pixabay-7201666": {
+   "group": "cuisine/seafood",
+   "shows": "fish and crab curry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/seafood|pixabay-3688482": {
+   "group": "cuisine/seafood",
+   "shows": "fish curry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/seafood|photo-1654863404432-cac67587e25d": {
+   "group": "cuisine/seafood",
+   "shows": "Bengali fish curry with green chillies",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/south-indian|pixabay-2408818": {
+   "group": "cuisine/south-indian",
+   "shows": "idli with sambar",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/south-indian|pixabay-1768906": {
+   "group": "cuisine/south-indian",
+   "shows": "masala dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/south-indian|photo-1589301760014-d929f3979dbc": {
+   "group": "cuisine/south-indian",
+   "shows": "idli with coconut chutney on a banana leaf (Unsplash alt says bread)",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/street-food|pixabay-10366227": {
+   "group": "cuisine/street-food",
+   "shows": "onion pakoras",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/street-food|pixabay-6765026": {
+   "group": "cuisine/street-food",
+   "shows": "aloo tikki on a street griddle",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "cuisine/street-food|pixabay-371377": {
+   "group": "cuisine/street-food",
+   "shows": "pav bhaji counter",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/aloo-paratha|pixabay-7078451": {
+   "group": "dish/aloo-paratha",
+   "shows": "Aloo Paratha",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/bhel-puri|pixabay-3513694": {
+   "group": "dish/bhel-puri",
+   "shows": "Bhel Puri",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/bhel-puri|pixabay-6258441": {
+   "group": "dish/bhel-puri",
+   "shows": "Bhel Puri",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/bhel-puri|photo-1641642399335-6867075ee7db": {
+   "group": "dish/bhel-puri",
+   "shows": "Bhel Puri",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/butter-chicken|pixabay-5154130": {
+   "group": "dish/butter-chicken",
+   "shows": "Butter Chicken",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/butter-chicken|pixabay-6465556": {
+   "group": "dish/butter-chicken",
+   "shows": "Butter Chicken",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chettinad-chicken|pixabay-7391879": {
+   "group": "dish/chettinad-chicken",
+   "shows": "Chettinad Chicken",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chicken-kathi-roll|pixabay-10387272": {
+   "group": "dish/chicken-kathi-roll",
+   "shows": "Chicken Kathi Roll",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chicken-kathi-roll|pixabay-10455216": {
+   "group": "dish/chicken-kathi-roll",
+   "shows": "Chicken Kathi Roll",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chicken-kathi-roll|pixabay-2456038": {
+   "group": "dish/chicken-kathi-roll",
+   "shows": "Chicken Kathi Roll",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chilli-paneer|pixabay-7043097": {
+   "group": "dish/chilli-paneer",
+   "shows": "Chilli Paneer",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chocolate-brownie|pixabay-4967195": {
+   "group": "dish/chocolate-brownie",
+   "shows": "Chocolate Brownie",
+   "diet": "egg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chocolate-brownie|photo-1624353365286-3f8d62daad51": {
+   "group": "dish/chocolate-brownie",
+   "shows": "Chocolate Brownie",
+   "diet": "egg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chocolate-brownie|photo-1570145820259-b5b80c5c8bd6": {
+   "group": "dish/chocolate-brownie",
+   "shows": "Chocolate Brownie",
+   "diet": "egg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chole-bhature|pixabay-10217334": {
+   "group": "dish/chole-bhature",
+   "shows": "Chole Bhature",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chole-bhature|pixabay-7683485": {
+   "group": "dish/chole-bhature",
+   "shows": "Chole Bhature",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/chole-bhature|pixabay-10570307": {
+   "group": "dish/chole-bhature",
+   "shows": "Chole Bhature",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/crab-masala|pixabay-4548004": {
+   "group": "dish/crab-masala",
+   "shows": "Crab Masala",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/crab-masala|pixabay-711634": {
+   "group": "dish/crab-masala",
+   "shows": "Crab Masala",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/dabeli|photo-1515084356819-83801a5f0a7a": {
+   "group": "dish/dabeli",
+   "shows": "Dabeli",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/dabeli|photo-1604236240482-7aeaa59f1329": {
+   "group": "dish/dabeli",
+   "shows": "Dabeli",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/dal-makhani|photo-1642821373475-cfd6c7301b18": {
+   "group": "dish/dal-makhani",
+   "shows": "Dal Makhani",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/egg-biryani|pixabay-845111": {
+   "group": "dish/egg-biryani",
+   "shows": "Egg Biryani",
+   "diet": "egg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/egg-biryani|pixabay-5549075": {
+   "group": "dish/egg-biryani",
+   "shows": "Egg Biryani",
+   "diet": "egg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/egg-fried-rice|pixabay-241051": {
+   "group": "dish/egg-fried-rice",
+   "shows": "Egg Fried Rice",
+   "diet": "egg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/egg-fried-rice|pixabay-1762493": {
+   "group": "dish/egg-fried-rice",
+   "shows": "Egg Fried Rice",
+   "diet": "egg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/egg-fried-rice|pixabay-3023040": {
+   "group": "dish/egg-fried-rice",
+   "shows": "Egg Fried Rice",
+   "diet": "egg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/fish-fry|pixabay-3688474": {
+   "group": "dish/fish-fry",
+   "shows": "Fish Fry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/fish-fry|pixabay-5883821": {
+   "group": "dish/fish-fry",
+   "shows": "Fish Fry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/fish-fry|pixabay-1684828": {
+   "group": "dish/fish-fry",
+   "shows": "Fish Fry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/fruit-custard|pixabay-8033204": {
+   "group": "dish/fruit-custard",
+   "shows": "Fruit Custard",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/grilled-chicken-bowl|pixabay-7672021": {
+   "group": "dish/grilled-chicken-bowl",
+   "shows": "Grilled Chicken Bowl",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/grilled-chicken-bowl|pixabay-7756518": {
+   "group": "dish/grilled-chicken-bowl",
+   "shows": "Grilled Chicken Bowl",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/grilled-chicken-bowl|pixabay-10545744": {
+   "group": "dish/grilled-chicken-bowl",
+   "shows": "Grilled Chicken Bowl",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/gulab-jamun|pixabay-7183474": {
+   "group": "dish/gulab-jamun",
+   "shows": "Gulab Jamun",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/gulab-jamun|pixabay-3856052": {
+   "group": "dish/gulab-jamun",
+   "shows": "Gulab Jamun",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/gulab-jamun|pixabay-3525631": {
+   "group": "dish/gulab-jamun",
+   "shows": "Gulab Jamun",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/hyderabadi-chicken-biryani|pixabay-4625963": {
+   "group": "dish/hyderabadi-chicken-biryani",
+   "shows": "Hyderabadi Chicken Biryani",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/hyderabadi-chicken-biryani|pixabay-8326234": {
+   "group": "dish/hyderabadi-chicken-biryani",
+   "shows": "Hyderabadi Chicken Biryani",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/idli-sambar|pixabay-2408818": {
+   "group": "dish/idli-sambar",
+   "shows": "Idli Sambar",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/idli-sambar|pixabay-577224": {
+   "group": "dish/idli-sambar",
+   "shows": "Idli Sambar",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/idli-sambar|pixabay-10085579": {
+   "group": "dish/idli-sambar",
+   "shows": "Idli Sambar",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/jeera-rice|photo-1789991184293-224a84e41900": {
+   "group": "dish/jeera-rice",
+   "shows": "Jeera Rice",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/kadai-paneer|pixabay-6950991": {
+   "group": "dish/kadai-paneer",
+   "shows": "Kadai Paneer",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/kung-pao-chicken|pixabay-5700078": {
+   "group": "dish/kung-pao-chicken",
+   "shows": "Kung Pao Chicken",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/kung-pao-chicken|photo-1605704922285-e82455dba38b": {
+   "group": "dish/kung-pao-chicken",
+   "shows": "Kung Pao Chicken",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/lemon-rice|photo-1666251214695-405f673b396a": {
+   "group": "dish/lemon-rice",
+   "shows": "Lemon Rice",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/masala-dosa|pixabay-1768906": {
+   "group": "dish/masala-dosa",
+   "shows": "Masala Dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/masala-dosa|pixabay-6971361": {
+   "group": "dish/masala-dosa",
+   "shows": "Masala Dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/masala-dosa|photo-1668236543090-82eba5ee5976": {
+   "group": "dish/masala-dosa",
+   "shows": "Masala Dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/medu-vada|pixabay-6305691": {
+   "group": "dish/medu-vada",
+   "shows": "Medu Vada",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/medu-vada|pixabay-371366": {
+   "group": "dish/medu-vada",
+   "shows": "Medu Vada",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/millet-khichdi|photo-1630409349416-24884761a307": {
+   "group": "dish/millet-khichdi",
+   "shows": "Millet Khichdi",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/millet-khichdi|photo-1707425197254-266fec098cae": {
+   "group": "dish/millet-khichdi",
+   "shows": "Millet Khichdi",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/mutton-biryani|pixabay-10548776": {
+   "group": "dish/mutton-biryani",
+   "shows": "Mutton Biryani",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/mysore-masala-dosa|pixabay-1768906": {
+   "group": "dish/mysore-masala-dosa",
+   "shows": "Mysore Masala Dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/mysore-masala-dosa|pixabay-6971361": {
+   "group": "dish/mysore-masala-dosa",
+   "shows": "Mysore Masala Dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/mysore-masala-dosa|pixabay-6971360": {
+   "group": "dish/mysore-masala-dosa",
+   "shows": "Mysore Masala Dosa",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-biryani|pixabay-6950994": {
+   "group": "dish/paneer-biryani",
+   "shows": "Paneer Biryani",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-butter-masala|pixabay-7043099": {
+   "group": "dish/paneer-butter-masala",
+   "shows": "Paneer Butter Masala",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-butter-masala|pixabay-8991043": {
+   "group": "dish/paneer-butter-masala",
+   "shows": "Paneer Butter Masala",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-butter-masala|photo-1603894584373-5ac82b2ae398": {
+   "group": "dish/paneer-butter-masala",
+   "shows": "Paneer Butter Masala",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-tikka-salad|pixabay-7279394": {
+   "group": "dish/paneer-tikka-salad",
+   "shows": "Paneer Tikka Salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-tikka-salad|pixabay-4929034": {
+   "group": "dish/paneer-tikka-salad",
+   "shows": "Paneer Tikka Salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/paneer-tikka-salad|photo-1567188040759-fb8a883dc6d8": {
+   "group": "dish/paneer-tikka-salad",
+   "shows": "Paneer Tikka Salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/pani-puri|pixabay-74974": {
+   "group": "dish/pani-puri",
+   "shows": "Pani Puri",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/pani-puri|pixabay-5894482": {
+   "group": "dish/pani-puri",
+   "shows": "Pani Puri",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/pani-puri|pixabay-2804569": {
+   "group": "dish/pani-puri",
+   "shows": "Pani Puri",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/pav-bhaji|pixabay-371377": {
+   "group": "dish/pav-bhaji",
+   "shows": "Pav Bhaji",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/peanut-chikki|pixabay-2201931": {
+   "group": "dish/peanut-chikki",
+   "shows": "Peanut Chikki",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/peanut-chikki|pixabay-1882067": {
+   "group": "dish/peanut-chikki",
+   "shows": "Peanut Chikki",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/peanut-chikki|pixabay-10262238": {
+   "group": "dish/peanut-chikki",
+   "shows": "Peanut Chikki",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/prawn-curry|pixabay-139166": {
+   "group": "dish/prawn-curry",
+   "shows": "Prawn Curry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/prawn-curry|pixabay-139168": {
+   "group": "dish/prawn-curry",
+   "shows": "Prawn Curry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/prawn-curry|pixabay-139161": {
+   "group": "dish/prawn-curry",
+   "shows": "Prawn Curry",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/quinoa-salad|pixabay-1832926": {
+   "group": "dish/quinoa-salad",
+   "shows": "Quinoa Salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/quinoa-salad|pixabay-1822176": {
+   "group": "dish/quinoa-salad",
+   "shows": "Quinoa Salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/quinoa-salad|pixabay-5326165": {
+   "group": "dish/quinoa-salad",
+   "shows": "Quinoa Salad",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/rasmalai|pixabay-5885584": {
+   "group": "dish/rasmalai",
+   "shows": "Rasmalai",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/rasmalai|pixabay-10233224": {
+   "group": "dish/rasmalai",
+   "shows": "Rasmalai",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/rasmalai|pixabay-5155933": {
+   "group": "dish/rasmalai",
+   "shows": "Rasmalai",
+   "diet": "veg",
+   "dessert": true,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/rava-upma|pixabay-346484": {
+   "group": "dish/rava-upma",
+   "shows": "Rava Upma",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/rogan-josh|pixabay-7176341": {
+   "group": "dish/rogan-josh",
+   "shows": "Rogan Josh",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/rogan-josh|photo-1559203244-78de52adba0e": {
+   "group": "dish/rogan-josh",
+   "shows": "Rogan Josh",
+   "diet": "nonveg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/schezwan-fried-rice|photo-1664717698774-84f62382613b": {
+   "group": "dish/schezwan-fried-rice",
+   "shows": "Schezwan Fried Rice",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/sprouts-chaat|pixabay-8377608": {
+   "group": "dish/sprouts-chaat",
+   "shows": "Sprouts Chaat",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/vada-pav|photo-1633669771791-fcda43b7d455": {
+   "group": "dish/vada-pav",
+   "shows": "Vada Pav",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/vada-pav|photo-1750767396969-f37060ebe07d": {
+   "group": "dish/vada-pav",
+   "shows": "Vada Pav",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-dum-biryani|pixabay-6964062": {
+   "group": "dish/veg-dum-biryani",
+   "shows": "Veg Dum Biryani",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-dum-biryani|pixabay-6950990": {
+   "group": "dish/veg-dum-biryani",
+   "shows": "Veg Dum Biryani",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-dum-biryani|pixabay-5668724": {
+   "group": "dish/veg-dum-biryani",
+   "shows": "Veg Dum Biryani",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-hakka-noodles|pixabay-7286737": {
+   "group": "dish/veg-hakka-noodles",
+   "shows": "Veg Hakka Noodles",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-hakka-noodles|photo-1789990662414-f607ba6405f3": {
+   "group": "dish/veg-hakka-noodles",
+   "shows": "Veg Hakka Noodles",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-thali-coastal|pixabay-6056720": {
+   "group": "dish/veg-thali-coastal",
+   "shows": "Veg Thali (Coastal)",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-thali-coastal|pixabay-51996": {
+   "group": "dish/veg-thali-coastal",
+   "shows": "Veg Thali (Coastal)",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "dish/veg-thali-coastal|pixabay-2731812": {
+   "group": "dish/veg-thali-coastal",
+   "shows": "Veg Thali (Coastal)",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-4048225": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-449952": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-1834784": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-5635015": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-4660847": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-1837150": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-5706576": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-5518359": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-4927286": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-5356682": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-710040": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|pixabay-1846137": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1710005897739-1f174b24de63": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1763626080059-523898c7ffef": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1761912915167-558fa68f16b7": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1785845506817-3a8db575a8e9": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1730965804534-eff996ac3249": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1730965805070-cfd326c69e8a": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "interior|photo-1730965803241-bc36c7fef81e": {
+   "group": "interior",
+   "shows": "restaurant interior, no food",
+   "diet": "none",
+   "dessert": false,
+   "reviewed_on": "2026-12-24"
+  },
+  "jain/chinese|pixabay-67411": {
+   "group": "jain/chinese",
+   "shows": "plain steamed rice in a porcelain bowl",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-25"
+  },
+  "jain/chinese|pixabay-517351": {
+   "group": "jain/chinese",
+   "shows": "steamed rice with black beans",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-25"
+  },
+  "jain/seafood|pixabay-1583098": {
+   "group": "jain/seafood",
+   "shows": "plain steamed rice in a dark bowl",
+   "diet": "veg",
+   "dessert": false,
+   "reviewed_on": "2026-12-25"
+  }
+ }
+}

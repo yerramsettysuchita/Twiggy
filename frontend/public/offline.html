@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF6EC">
+<title>Offline · Twiggy</title>
+<meta name="description" content="Twiggy is offline: nothing was changed, and your cart is saved on the server.">
+<!-- Self-contained on purpose: the service worker precaches this one file, and it needs no script or style
+     chunk from the network to show its message (a Next page would stay blank offline). Same tokens as the app
+     (the design tokens): paper #FBF6EC, surface #F3EADB, ink #2B2118, secondary #6A5A49, accent #C4420E, system font (comic identity, the comic identity notes). -->
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 21px;
+         background: #FBF6EC; color: #2B2118; -webkit-font-smoothing: antialiased;
+         font-family: -apple-system, BlinkMacSystemFont, "Inter Display", Inter, system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { width: 100%; max-width: 440px; padding: 34px; border-radius: 28px; background: #fff; text-align: center;
+         box-shadow: 0 0 0 1px rgba(0,0,0,.03), 0 1px 2px rgba(0,0,0,.04), 0 4px 12px rgba(0,0,0,.04), 0 12px 32px rgba(0,0,0,.04); }
+  .brand { margin: 0 0 21px; color: #C4420E; font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; }
+  svg { display: block; width: 160px; height: 120px; margin: 0 auto 21px; }
+  h1 { margin: 0 0 8px; font-size: 1.75rem; line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; }
+  p { margin: 0 0 21px; color: #6A5A49; font-size: 0.9375rem; line-height: 1.45; text-wrap: pretty; }
+  ul { margin: 0 0 21px; padding: 13px 21px; list-style: none; border-radius: 16px; background: #F3EADB; text-align: left;
+       font-size: 0.8125rem; line-height: 1.6; color: #2B2118; }
+  li::before { content: "✓"; color: #3E7A2C; font-weight: 700; margin-right: 8px; }
+  a { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 28px; border-radius: 9999px;
+      background: #C4420E; color: #fff; font-weight: 600; text-decoration: none;
+      box-shadow: 0 1px 2px rgba(150,45,5,.25), 0 4px 12px rgba(196,66,14,.22); transition: background-color .16s; }
+  a:hover { background: #A6370B; }
+  a:focus-visible { outline: 3px solid #C4420E; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { a { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">Twiggy</p>
+  <!-- a clay cup of chai beside a resting bicycle bell: the same drawing as the app's offline empty state -->
+  <svg viewBox="0 0 160 120" aria-hidden="true" fill="none" stroke="#2B2118" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="80" cy="108" rx="50" ry="6" fill="#E8DDCB" stroke="none"/>
+    <path d="M42 58h44l-6 40H48z" fill="#B5533C" stroke-width="3.2"/>
+    <ellipse cx="64" cy="58" rx="22" ry="5" fill="#C98B4E" stroke-width="3.2"/>
+    <path d="M56 46c-5-5 5-8 0-14M70 46c-5-5 5-8 0-14" stroke-width="1.6"/>
+    <path d="M98 92a17 17 0 0 1 34 0z" fill="#CDD0D3" stroke-width="3.2"/>
+    <rect x="94" y="92" width="42" height="6" rx="3" fill="#A7A9AC" stroke-width="3.2"/>
+    <circle cx="115" cy="72" r="3" fill="#2B2118" stroke-width="3.2"/>
+  </svg>
+  <h1>You are offline</h1>
+  <p>Menus, carts and orders need a connection, so nothing was changed.</p>
+  <ul>
+    <li>Your cart is saved on the server</li>
+    <li>No order is placed while you are offline</li>
+    <li>Prices and menus load fresh when you are back</li>
+  </ul>
+  <a id="again" href="/">Try again</a>
+</main>
+<script>
+  // back to the page the user was opening (?from= set by the service worker), same-site paths only
+  var from = new URLSearchParams(location.search).get("from") || "/"
+  if (from.charAt(0) === "/" && from.charAt(1) !== "/") document.getElementById("again").href = from
+</script>
+</body>
+</html>

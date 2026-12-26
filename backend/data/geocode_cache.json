@@ -1,0 +1,182 @@
+{
+ "Cubbon Park, Bengaluru": {
+  "lat": 12.9742535,
+  "lng": 77.5921906,
+  "osm": "way/22895320",
+  "display_name": "Cubbon Park, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India"
+ },
+ "Bangalore Palace, Bengaluru": {
+  "lat": 12.9985954,
+  "lng": 77.5920086,
+  "osm": "way/143384387",
+  "display_name": "Bangalore Palace, Jayamahal Road, Rajamahal, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560006, India"
+ },
+ "KSR Bengaluru City Junction": {
+  "lat": 12.9781473,
+  "lng": 77.5695618,
+  "osm": "way/373566738",
+  "display_name": "Bangalore Junction, Gubbi Thotadappa Road, Cottonpete, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560023, India"
+ },
+ "Shivaji Park, Dadar, Mumbai": {
+  "lat": 19.0272788,
+  "lng": 72.8383977,
+  "osm": "way/113711205",
+  "display_name": "Shivaji Park, Dadar West, G/N Ward, Mumbai Zone 2, Mumbai, Mumbai City District, Maharashtra, 400028, India"
+ },
+ "Juhu Beach, Mumbai": {
+  "lat": 19.1026521,
+  "lng": 72.8246792,
+  "osm": "way/151253238",
+  "display_name": "Juhu Beach, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, India"
+ },
+ "Powai Lake, Mumbai": {
+  "lat": 19.1277203,
+  "lng": 72.9062142,
+  "osm": "relation/8546709",
+  "display_name": "Powai Lake, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India"
+ },
+ "Bandstand Promenade, Bandra, Mumbai": {
+  "lat": 19.0505041,
+  "lng": 72.8214123,
+  "osm": "way/31184544",
+  "display_name": "Bandstand Promenade, Bandstand, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400150, India"
+ },
+ "India Gate, New Delhi": {
+  "lat": 28.6129332,
+  "lng": 77.2294928,
+  "osm": "way/361709652",
+  "display_name": "India Gate, Shahjahan Road, Pandara Park, Central Vista, New Delhi, Delhi, 110003, India"
+ },
+ "Connaught Place, New Delhi": {
+  "lat": 28.6317695,
+  "lng": 77.2193804,
+  "osm": "node/561299050",
+  "display_name": "Connaught Place, New Delhi, Delhi, 110001, India"
+ },
+ "Red Fort, Delhi": {
+  "lat": 28.656081,
+  "lng": 77.2407959,
+  "osm": "way/264863907",
+  "display_name": "Red Fort, Chandni Chowk, Old Delhi, City & Sadar, Delhi, Old Delhi, Delhi, 110003, India"
+ },
+ "Charminar, Hyderabad": {
+  "lat": 17.3616024,
+  "lng": 78.4746421,
+  "osm": "way/238186115",
+  "display_name": "Charminar, Charminar Circle, Laad Bazaar, Khilwat, Ward 49 Ghansi Bazar, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, 500002, India"
+ },
+ "Birla Mandir, Hyderabad": {
+  "lat": 17.4056977,
+  "lng": 78.4692594,
+  "osm": "way/318505362",
+  "display_name": "Birla Mandir, Adarsh Nagar, Hill Fort, Ward 78 Gunfoundry, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, 500063, India"
+ },
+ "Salar Jung Museum, Hyderabad": {
+  "lat": 17.371392,
+  "lng": 78.4801498,
+  "osm": "way/238284090",
+  "display_name": "Salar Jung Museum, Darul Shifa Road, Dar-Ul-Shifa, Purani Haveli, Ward 32 Patthergatti, Greater Hyderabad Municipal Corporation South Zone, Hyderabad, Charminar mandal, Hyderabad, Telangana, 500005, India"
+ },
+ "Golconda Fort, Hyderabad": {
+  "lat": 17.3833665,
+  "lng": 78.4010991,
+  "osm": "relation/9128913",
+  "display_name": "Golconda Fort, Commoner Stairs, Bada Bazaar, Golconda, Ward 66 Langar Houz, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Golconda mandal, Hyderabad, Telangana, 500008, India"
+ },
+ "Lumbini Park, Hyderabad": {
+  "lat": 17.4097139,
+  "lng": 78.4728234,
+  "osm": "way/29124134",
+  "display_name": "Lumbini Park, Saifabad, Ward 91 Khairatabad, Greater Hyderabad Municipal Corporation Central Zone, Hyderabad, Khairatabad mandal, Hyderabad, Telangana, India"
+ },
+ "Marina Beach, Chennai": {
+  "lat": 13.0532752,
+  "lng": 80.2833106,
+  "osm": "way/22902280",
+  "display_name": "Marina Beach, Zone 9 Teynampet, Chennai, Chennai Metropolitan Area, Mylapore, Chennai District, Tamil Nadu, India"
+ },
+ "Puratchi Thalaivar Dr. M.G. Ramachandran Central Railway Station, Chennai": {
+  "lat": 13.0824232,
+  "lng": 80.2759622,
+  "osm": "node/2481969291",
+  "display_name": "Puratchi Thalaivar Dr. M. G. Ramachandran Central, pathway, Evening Bazaar, Ward 59, Zone 5 Royapuram, Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, 524344, India"
+ },
+ "Kapaleeshwarar Temple, Mylapore, Chennai": {
+  "lat": 13.0334336,
+  "lng": 80.268696,
+  "osm": "relation/21203725",
+  "display_name": "Kapaleeshwarar Temple, Pichupillan Street, Mylapore, Zone 9 Teynampet, Chennai, Chennai Metropolitan Area, Mylapore, Chennai District, Tamil Nadu, 600004, India"
+ },
+ "Valluvar Kottam, Chennai": {
+  "lat": 13.0540763,
+  "lng": 80.2418275,
+  "osm": "way/209535268",
+  "display_name": "Valluvar Kottam, Valluvar Kottam High Road, Tirumurthy Nagar, Ward 113, Zone 9 Teynampet, Chennai, Chennai Metropolitan Area, Guindy, Chennai District, Tamil Nadu, 600034, India"
+ },
+ "Pondy Bazaar, T. Nagar, Chennai": {
+  "lat": 13.0408481,
+  "lng": 80.2389182,
+  "osm": "node/14509161894",
+  "display_name": "Pondy Bazaar, Ward 136, Zone 10 Kodambakkam, Chennai, Chennai Metropolitan Area, Guindy, Chennai District, Tamil Nadu, 600017, India"
+ },
+ "Shaniwar Wada, Pune": {
+  "lat": 18.5193826,
+  "lng": 73.8553566,
+  "osm": "way/1145089204",
+  "display_name": "Shaniwar Wada, Shivaji Road, Kasba Peth, Pune, Pune City Subdistrict, Pune, Maharashtra, 411001, India"
+ },
+ "Aga Khan Palace, Pune": {
+  "lat": 18.5523293,
+  "lng": 73.9014785,
+  "osm": "way/215998839",
+  "display_name": "Aga Khan Palace, Nagar Road, Kalyani Nagar, Pune City Subdistrict, Pune, Maharashtra, 411011, India"
+ },
+ "Pune Junction railway station": {
+  "lat": 18.5288773,
+  "lng": 73.8744146,
+  "osm": "node/343304315",
+  "display_name": "Pune Junction, Near Jahangir Hospital, Sassoon Marg, Somwar Peth, Pune, Pune City Subdistrict, Pune, Maharashtra, 411001, India"
+ },
+ "Savitribai Phule Pune University": {
+  "lat": 18.5528441,
+  "lng": 73.8266441,
+  "osm": "way/995138926",
+  "display_name": "Savitribai Phule Pune University, University Road, Model Colony, Pune, Pune City Subdistrict, Pune, Maharashtra, 411007, India"
+ },
+ "Humayun Tomb, Delhi": {
+  "lat": 28.5930135,
+  "lng": 77.2482725,
+  "osm": "relation/2914318",
+  "display_name": "Humayun's Tomb Complex, Sabz Burj Circle, Central, Delhi, South East Delhi, Delhi, 110013, India"
+ },
+ "Lotus Temple, Delhi": {
+  "lat": 28.5533633,
+  "lng": 77.2586061,
+  "osm": "way/44827278",
+  "display_name": "Lotus Temple, Lotus Temple Road, Govindpuri, Okhla, Central, Delhi, South East Delhi, Delhi, 110020, India"
+ },
+ "Vidhana Soudha, Bengaluru": {
+  "lat": 12.9772093,
+  "lng": 77.5900021,
+  "osm": "node/663551443",
+  "display_name": "Vidhana Soudha, Doctor B R Ambedkar Veedhi, High Grounds, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India"
+ },
+ "M. Chinnaswamy Stadium, Bengaluru": {
+  "lat": 12.9788127,
+  "lng": 77.5995775,
+  "osm": "way/28126916",
+  "display_name": "M Chinnaswamy Stadium, Queen's Road, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India"
+ },
+ "Fergusson College, Pune": {
+  "lat": 18.5241485,
+  "lng": 73.8385915,
+  "osm": "way/208180365",
+  "display_name": "Fergusson College, Gopal Krushna Gokhale Path, Deccan Gymkhana, Pune, Pune City Subdistrict, Pune, Maharashtra, 411004, India"
+ },
+ "Chhatrapati Shivaji Maharaj International Airport, Mumbai": {
+  "lat": 19.0901376,
+  "lng": 72.8638223,
+  "osm": "way/22826676",
+  "display_name": "Chhatrapati Shivaji Maharaj International Airport, N Patkar Marg, Shastri Nagar, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400057, India"
+ }
+}

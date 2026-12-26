@@ -1,0 +1,425 @@
+{
+  "dishes": {
+    "Masala Dosa": {
+      "fdc_id": 2709129,
+      "description": "Dosa, with filling",
+      "data_type": "Survey (FNDDS)",
+      "kcal_per_100g": 184.0,
+      "protein_g_per_100g": 5.46,
+      "serving_grams": 300.0,
+      "url": "https://fdc.nal.usda.gov/food-details/2709129/nutrients",
+      "source_kcal_per_serving": 552,
+      "source_protein_g_per_serving": 16.4,
+      "status": "disagrees",
+      "label": "Approximate",
+      "verified": false,
+      "query": "dosa with filling",
+      "match_quality": "exact_item",
+      "basis": "USDA FNDDS item 2709129"
+    },
+    "Mysore Masala Dosa": {
+      "fdc_id": 2709129,
+      "description": "Dosa, with filling",
+      "data_type": "Survey (FNDDS)",
+      "kcal_per_100g": 184.0,
+      "protein_g_per_100g": 5.46,
+      "serving_grams": 300.0,
+      "url": "https://fdc.nal.usda.gov/food-details/2709129/nutrients",
+      "source_kcal_per_serving": 552,
+      "source_protein_g_per_serving": 16.4,
+      "status": "disagrees",
+      "label": "Approximate",
+      "verified": false,
+      "query": "dosa with filling",
+      "match_quality": "exact_item",
+      "basis": "USDA FNDDS item 2709129"
+    },
+    "Idli Sambar": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Medu Vada": {
+      "fdc_id": 2709130,
+      "description": "Vada",
+      "data_type": "Survey (FNDDS)",
+      "kcal_per_100g": 266.0,
+      "protein_g_per_100g": 12.75,
+      "serving_grams": 250.0,
+      "url": "https://fdc.nal.usda.gov/food-details/2709130/nutrients",
+      "source_kcal_per_serving": 665,
+      "source_protein_g_per_serving": 31.9,
+      "status": "disagrees",
+      "label": "Approximate",
+      "verified": false,
+      "query": "vada",
+      "match_quality": "exact_item",
+      "basis": "USDA FNDDS item 2709130"
+    },
+    "Rava Upma": {
+      "fdc_id": 2709128,
+      "description": "Upma",
+      "data_type": "Survey (FNDDS)",
+      "kcal_per_100g": 87.0,
+      "protein_g_per_100g": 1.98,
+      "serving_grams": 250.0,
+      "url": "https://fdc.nal.usda.gov/food-details/2709128/nutrients",
+      "source_kcal_per_serving": 218,
+      "source_protein_g_per_serving": 5.0,
+      "status": "disagrees",
+      "label": "Approximate",
+      "verified": false,
+      "query": "upma",
+      "match_quality": "exact_item",
+      "basis": "USDA FNDDS item 2709128"
+    },
+    "Aloo Paratha": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Butter Chicken": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "query": "butter chicken",
+      "note": "No FNDDS item matched this dish exactly; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Hyderabadi Chicken Biryani": {
+      "fdc_id": 2706538,
+      "description": "Biryani with chicken",
+      "data_type": "Survey (FNDDS)",
+      "kcal_per_100g": 104.0,
+      "protein_g_per_100g": 7.15,
+      "serving_grams": 350.0,
+      "url": "https://fdc.nal.usda.gov/food-details/2706538/nutrients",
+      "source_kcal_per_serving": 364,
+      "source_protein_g_per_serving": 25.0,
+      "status": "disagrees",
+      "label": "Approximate",
+      "verified": false,
+      "query": "biryani chicken",
+      "match_quality": "exact_item",
+      "basis": "USDA FNDDS item 2706538"
+    },
+    "Mutton Biryani": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Egg Biryani": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Veg Dum Biryani": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Paneer Biryani": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Dal Makhani": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Chole Bhature": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Pav Bhaji": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Vada Pav": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Gulab Jamun": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Rasmalai": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Paneer Butter Masala": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Kadai Paneer": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Chocolate Brownie": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Egg Fried Rice": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Schezwan Fried Rice": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Kung Pao Chicken": {
+      "status": "pending",
+      "label": "Approximate",
+      "verified": false,
+      "note": "Not looked up yet (rate limit); re-run scripts/enrich_nutrition.py.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Jeera Rice": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Lemon Rice": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Millet Khichdi": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Bhel Puri": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Pani Puri": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Dabeli": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Sprouts Chaat": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Peanut Chikki": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Fruit Custard": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Chettinad Chicken": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Rogan Josh": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Crab Masala": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Prawn Curry": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Fish Fry": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Chicken Kathi Roll": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Chilli Paneer": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Veg Manchurian": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Veg Hakka Noodles": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Grilled Chicken Bowl": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Quinoa Salad": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: USDA FoodData Central, Food and Nutrient Database for Dietary Studies (FNDDS)"
+    },
+    "Paneer Tikka Salad": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    },
+    "Veg Thali (Coastal)": {
+      "status": "no_exact_item",
+      "label": "Approximate",
+      "verified": false,
+      "note": "USDA FNDDS has no exact food for this dish; the range is a recipe-based estimate.",
+      "match_quality": "none",
+      "basis": "recipe components: Indian Food Composition Tables 2017 (Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K), ICMR-National Institute of Nutrition, Hyderabad"
+    }
+  },
+  "about": "Per-dish trace of nutrition_estimates.json to an exact USDA FNDDS item. Written by scripts/enrich_nutrition.py; do not edit by hand.",
+  "source": {
+    "name": "USDA FoodData Central, FNDDS (Survey) foods, values per 100 g",
+    "url": "https://fdc.nal.usda.gov/"
+  },
+  "rule": "verified = an exact item exists AND its per-serving kcal is within 10 % of our range. Everything else is labelled Approximate.",
+  "checked_on": "2026-12-22"
+}

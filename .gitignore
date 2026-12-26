@@ -1,0 +1,79 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw dataset zip (the extracted backend/data/twiggy_genie_v1/ IS committed)
+backend/data/raw/
+Dataset.zip
+*.zip
+
+# Image downloads cache (resized outputs in frontend/public/food/ are committed)
+images/.cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 3D source files (Sketchfab download, about 83 MB): only the optimised GLBs in frontend/public/hero are shipped
+frontend/assets/3d-source/
+
+# owner feedback transcription venv (docs/feedback, local only)
+docs/feedback/.venv-asr/
+
+# Mood references downloaded from the internet (comic identity): study only, never shipped or committed
+design-assets/reference/
+
+
+# Film tooling and its outputs stay local (the film is on YouTube, https://youtu.be/UjAv4S5WhtM): the Remotion project, the
+# recorder, the MCP demo client and the voice-over scripts
+video-ad/
+docs/demo/
+frontend/scripts/demo/
+scripts/mcp_demo_client.py
+
+# Owner feedback recordings and transcripts: personal, local only
+docs/feedback/
+
+# README images (hero, stats, film thumbnail, icons, gallery): always committed. Nothing above ignores them; these
+# two lines keep it that way if a wider image rule is ever added above (the archive and docs/screenshots stay ignored)
+!docs/readme/
+!docs/readme/**
+
+# Screenshot history (hundreds of MB): only the README hero is committed
+docs/screenshots/*
+!docs/screenshots/readme-hero.png
+
+# Scratch files and extra Next.js build folders
+frontend/scripts/.tmp-*
+.next-*/
+
+# AI assistant working files: local only, never committed
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Test and type-check caches
+backend/.hypothesis/
+*.tsbuildinfo

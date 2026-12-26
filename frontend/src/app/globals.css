@@ -1,0 +1,504 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+  Twiggy design tokens v2 (the brand notes, the design system notes, the design tokens).
+  Calm, white and grey surfaces; ONE orange accent; green and red only for diet marks and safety.
+  Every text colour is AA on white and on the grey surface (ratios in the design tokens).
+*/
+
+@custom-variant dark (&:is(.dark *));
+/* entry screens on a short laptop window (1280x800, 1366x768): tighter vertical spacing so a whole step fits */
+@custom-variant short (@media (min-width: 64rem) and (max-height: 56rem));
+
+@theme inline {
+  /* Apple devices render real SF Pro from the system; everywhere else Inter (variable, optical size axis).
+     No SF Pro font file is shipped. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter Display", var(--font-inter), Inter, system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --font-heading: var(--font-display);
+
+  /* type sizes in rem, so text follows the reader's browser font size (the web's Dynamic Type); 1rem = 16 px by default.
+     The semantic type-* utilities below set size, weight, leading and tracking together. */
+  --text-caption: 0.8125rem; /* 13 px */
+  --text-subhead: 0.9375rem; /* 15 px */
+  --text-body: 1.0625rem; /* 17 px */
+  --text-headline: 1.0625rem; /* 17 px */
+  /* legacy steps, kept so older screens line up with the new scale */
+  --text-xs: 0.8125rem; /* 13 px */
+  --text-sm: 0.9375rem; /* 15 px */
+  --text-base: 1rem; /* 16 px */
+  --text-lg: 1.0625rem; /* 17 px */
+  --text-xl: 1.5rem; /* 24 px */
+  --text-2xl: 1.75rem; /* 28 px */
+  --text-3xl: 1.875rem; /* 30 px */
+  --text-4xl: 2.5rem; /* 40 px */
+  --text-5xl: 4rem; /* 64 px */
+
+  /* Fibonacci spacing: p-fib1 = 8px ... p-fib7 = 144px */
+  --spacing-fib0: 5px;
+  --spacing-fib1: 8px;
+  --spacing-fib2: 13px;
+  --spacing-fib3: 21px;
+  --spacing-fib4: 34px;
+  --spacing-fib5: 55px;
+  --spacing-fib6: 89px;
+  --spacing-fib7: 144px;
+
+  /* shape: cards 20, images 16, controls pill */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-image: 16px;
+  --radius-card: 20px;
+  --radius-sheet: 28px;
+
+  /* depth: layered soft shadows, never a border on a card */
+  --shadow-hairline: 0 0 0 1px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 0 0 1px rgba(0, 0, 0, 0.03), 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 0 0 1px rgba(0, 0, 0, 0.03), 0 2px 4px rgba(0, 0, 0, 0.04), 0 10px 24px rgba(0, 0, 0, 0.07), 0 24px 56px rgba(0, 0, 0, 0.08);
+  --shadow-raised: var(--shadow-card-hover);
+  --shadow-float: 0 8px 24px rgba(0, 0, 0, 0.10), 0 32px 80px rgba(0, 0, 0, 0.14);
+  --shadow-button: 0 1px 2px rgba(150, 45, 5, 0.25), 0 4px 12px rgba(196, 66, 14, 0.22);
+
+  /* motion */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  /* a damped spring (mass 1, stiffness 260, damping 24: about 3 % overshoot, settles in 600 ms), sampled every
+     20 ms into linear() by a 1 ms simulation (see the design system notes). Use it with --duration-sheet. */
+  --ease-spring: linear(0, 0.047, 0.154, 0.29, 0.433, 0.567, 0.686, 0.785, 0.863, 0.923, 0.966, 0.995, 1.014, 1.024, 1.028, 1.029, 1.026, 1.023, 1.019, 1.015, 1.011, 1.008, 1.005, 1.003, 1.002, 1.001, 1, 0.999, 0.999, 0.999, 1);
+  --duration-instant: 100ms;
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+  --duration-slow: 400ms;
+  --duration-sheet: 600ms;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-reveal: reveal var(--duration-slow) var(--ease-out-soft) both;
+  --animate-pop: pop 360ms var(--ease-spring) both;
+
+  /* colour: neutrals */
+  /* "Indian indie comic" (the comic identity notes): warm paper page, curd-white cards, tamarind-black ink */
+  --color-paper: #FBF6EC;
+  --color-white: #FFFDF8; /* cards, sheets, inputs: curd white, lifts off the paper */
+  --color-surface: #F6EFE2;
+  --color-surface-2: #F3EADB;
+  --color-ink: #2B2118; /* text and outlines: 14.6:1 on paper */
+  --color-ink-2: #6A5A49; /* secondary text: 6.2:1 on paper, 5.6:1 on surface-2 */
+  --color-hairline: #E8DDCB;
+  /* the reference palette, for illustration, borders and dividers only (never text, never a second action colour) */
+  --color-leaf: #3E7A2C;
+  --color-leaf-light: #8DB86B;
+  --color-turmeric: #E3A21A;
+  --color-chilli: #C8361C;
+  --color-tamarind: #6E3F22;
+  --color-brass: #B8862F;
+  --color-steel: #A7A9AC;
+  --color-terracotta: #B5533C;
+  /* colour: the one accent */
+  --color-accent-50: #FFF4EE;
+  --color-accent-100: #FFE6D8;
+  --color-accent-400: #F0763E; /* decoration only (icons on tint, illustrations): never text */
+  --color-accent-600: #C4420E; /* buttons, links, accent text: 5.0:1 on white */
+  --color-accent-700: #A6370B; /* pressed, small accent text on tint: 6.3:1 */
+  /* colour: diet marks and safety only */
+  --color-veg: #0F7B3A;
+  --color-veg-tint: #EAF6EE;
+  --color-nonveg: #B42318;
+  --color-egg: #A15C07;
+  --color-blocked: #B42318;
+  --color-blocked-tint: #FDEEEC;
+  --color-warning: #A15C07;
+  --color-warning-tint: #FFF5E3;
+
+  /* legacy names (pre-v2 screens), mapped onto the v2 palette */
+  --color-saffron-50: var(--color-accent-50);
+  --color-saffron-500: var(--color-accent-400);
+  --color-saffron-600: var(--color-accent-600);
+  --color-saffron-700: var(--color-accent-700);
+  --color-ink-900: #2B2118;
+  --color-ink-700: #44362A;
+  --color-ink-600: #57483A;
+  --color-ink-500: #6A5A49;
+  --color-ink-300: #D6C9B4;
+  --color-ink-200: #E8DDCB;
+  --color-ink-100: #F6EFE2;
+
+  /* shadcn/ui variables mapped onto the tokens */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  /* the header's height: compact on phones and tablets, 80 px on desktop; sticky bars sit right under it */
+  --header-h: 4rem;
+  @media (width >= 64rem) { --header-h: 5rem; }
+  --radius: 16px;
+  --background: #FBF6EC;
+  --foreground: #2B2118;
+  --card: #FFFDF8;
+  --card-foreground: #2B2118;
+  --popover: #FFFDF8;
+  --popover-foreground: #2B2118;
+  --primary: #C4420E;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F6EFE2;
+  --secondary-foreground: #2B2118;
+  --muted: #F6EFE2;
+  --muted-foreground: #6A5A49;
+  --accent: #FFF4EE;
+  --accent-foreground: #A6370B;
+  --destructive: #B42318;
+  --border: #E8DDCB;
+  --input: #D6C9B4;
+  --ring: #C4420E;
+}
+
+@keyframes shimmer {
+  from { background-position: 150% 0; }
+  to { background-position: -50% 0; }
+}
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pop {
+  from { transform: scale(0.6); }
+  to { transform: scale(1); }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-size: 1rem;
+    line-height: 1.45;
+    letter-spacing: -0.006em;
+    font-optical-sizing: auto;
+    font-feature-settings: "cv11", "ss03";
+  }
+  @media (width >= 48rem) {
+    body { font-size: 1.0625rem; }
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  p { text-wrap: pretty; }
+  /* every number that matters lines up: money, times, ratings */
+  .num, td, [data-num], time {
+    font-variant-numeric: tabular-nums;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent-600);
+    outline-offset: 2px;
+  }
+  ::selection { background: var(--color-accent-100); }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ---------- semantic type: size, weight, leading and tracking in one class (desktop / mobile) ---------- */
+@utility type-hero {
+  font-family: var(--font-display); font-size: 2.5rem; line-height: 1.05; letter-spacing: -0.025em; font-weight: 600;
+  @media (width >= 48rem) { font-size: 4rem; }
+}
+@utility type-title {
+  font-family: var(--font-display); font-size: 1.875rem; line-height: 1.1; letter-spacing: -0.022em; font-weight: 600;
+  @media (width >= 48rem) { font-size: 2.5rem; }
+}
+@utility type-section {
+  font-family: var(--font-display); font-size: 1.5rem; line-height: 1.1; letter-spacing: -0.02em; font-weight: 600;
+  @media (width >= 48rem) { font-size: 1.75rem; }
+}
+@utility type-headline {
+  font-size: 1.0625rem; line-height: 1.3; letter-spacing: -0.012em; font-weight: 600;
+}
+@utility type-body {
+  font-size: 1rem; line-height: 1.45; letter-spacing: -0.006em;
+  @media (width >= 48rem) { font-size: 1.0625rem; }
+}
+@utility type-subhead {
+  font-size: 0.9375rem; line-height: 1.4; letter-spacing: -0.004em;
+}
+@utility type-caption {
+  font-size: 0.8125rem; line-height: 1.35; letter-spacing: 0;
+}
+@utility type-eyebrow {
+  font-size: 0.75rem; line-height: 1.3; letter-spacing: 0.06em; font-weight: 600; text-transform: uppercase;
+}
+
+/* ---------- layout ---------- */
+/* the page frame: one 1240 px content column (1288 px with 24 px gutters) for header, hero, every section and the
+   footer, so all share the same left and right edges at 1280, 1440 and 1920 px; Fibonacci gutters below that */
+@utility page {
+  margin-inline: auto; width: 100%; max-width: 1288px; padding-inline: 21px;
+  @media (width >= 48rem) { padding-inline: 34px; }
+  @media (width >= 80rem) { padding-inline: 24px; }
+}
+@utility grid-12 {
+  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 21px;
+  @media (width >= 64rem) { column-gap: 34px; }
+}
+/* space between home sections: 34 px on phones (owner, 26 Dec: the home page was too long on a phone), 55 px from
+   tablets up (owner's design review: 48 to 56 px; 89 px left the page feeling empty at 1440 px) */
+@utility section-gap {
+  margin-top: 34px;
+  @media (width >= 48rem) { margin-top: 55px; }
+}
+/* the home hero (components/twiggy/home-hero.tsx). Phone: the greeting with a small thali accent beside it, then the
+   search and the safety line across the full width. Desktop: copy on the left half, the large thali on the right,
+   with two flexible empty rows so the copy block sits in the middle of the plate's height. */
+.home-hero {
+  display: grid; column-gap: 13px; row-gap: 21px;
+  grid-template-columns: minmax(0, 1fr) 88px;
+  grid-template-areas: "t a" "c c";
+}
+@media (width >= 40rem) { .home-hero { grid-template-columns: minmax(0, 1fr) 128px; } }
+@media (width >= 64rem) {
+  .home-hero {
+    column-gap: 34px; row-gap: 21px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    grid-template-areas: ". a" "t a" "c a" ". a";
+  }
+}
+
+/* ---------- surfaces and effects ---------- */
+@utility glass {
+  background: rgba(251, 246, 236, 0.88); /* warm paper, see DESIGN_COMIC.md */
+  backdrop-filter: saturate(180%) blur(24px);
+}
+@utility frosted {
+  background: rgba(255, 253, 248, 0.84);
+  backdrop-filter: saturate(160%) blur(12px);
+}
+@utility skeleton-shimmer {
+  background-color: var(--color-surface-2);
+  background-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.75) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: var(--animate-shimmer);
+}
+/* consistent food photo treatment: a touch warmer and crisper, never oversaturated. Written with Tailwind's filter
+   variables so it composes with `grayscale` (a closed restaurant's photo); a plain `filter:` here overrode it. */
+/* real food photos: a slightly warm treatment (4% sepia, a touch of saturation) that never changes what the food is,
+   framed by a fine tamarind ink rule drawn inside the picture (an outline paints over the image, a ring would not) */
+@utility photo {
+  --tw-saturate: saturate(1.04);
+  --tw-contrast: contrast(1.02);
+  --tw-sepia: sepia(0.04);
+  outline: 1px solid rgb(110 63 34 / 0.22);
+  outline-offset: -1px;
+  filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+}
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+@utility reveal {
+  animation: var(--animate-reveal);
+}
+
+/* legacy: 1.618:1 card images (replaced by 4:3 in v2 screens) */
+@utility aspect-golden {
+  aspect-ratio: 1.618 / 1;
+}
+
+/* desktop: storefront 61.8 % and Genie 38.2 % */
+@media (min-width: 1024px) {
+  .split-main {
+    flex: 0 0 61.8%;
+    max-width: 61.8%;
+  }
+  .split-genie {
+    flex: 0 0 38.2%;
+    max-width: 38.2%;
+  }
+}
+
+/* ---------- motion system (Phase 3) ----------
+   1. Shared element: a restaurant card's photo morphs into the restaurant page banner (React <ViewTransition>
+      name="rc-photo-<id>" share="morph" on both). 420 ms on the spring's ease-out, a 2 px blur mid-flight hides
+      the scaling; the rest of the page crossfades quickly underneath.
+   2. Reveal: listing cards rise 12 px and fade in, 40 ms apart (index capped, so a long grid never waits).
+   3. Press: tappable cards scale to 0.98, buttons to 0.97 (see ds/button.tsx), 160 ms.
+   4. Cart bar: springs up from below the first time it appears (@starting-style, no JS); the total pops when it
+      changes. Stepper: ADD morphs into  -  qty  +  on the spring (ds/stepper.tsx).
+   Reduced motion: every one of these is an instant change (view transitions are switched off below). */
+::view-transition-group(.morph) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--ease-out-soft);
+}
+::view-transition-image-pair(.morph) {
+  animation-name: tw-via-blur;
+}
+@keyframes tw-via-blur {
+  35% { filter: blur(2px); }
+}
+::view-transition-old(root), ::view-transition-new(root) {
+  animation-duration: 200ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*), ::view-transition-image-pair(*) {
+    animation: none !important;
+  }
+}
+@utility press {
+  transition-property: transform, box-shadow;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-out-soft);
+  &:active { transform: scale(0.98); }
+}
+.cart-bar {
+  transition: translate var(--duration-sheet) var(--ease-spring), opacity var(--duration-base) var(--ease-out-soft),
+              scale var(--duration-fast) var(--ease-out-soft), background-color var(--duration-fast) var(--ease-out-soft);
+  translate: 0 0;
+  opacity: 1;
+  @starting-style {
+    translate: 0 140%;
+    opacity: 0;
+  }
+}
+
+/* onboarding steps: the step in view is full size, its neighbours recede as they scroll away
+   (scroll-driven animation where supported; static elsewhere and with reduced motion). No fill mode: a step outside
+   the carousel has no animation applied, so it keeps full contrast (it is clipped, nobody sees it, but
+   accessibility checkers read its colours) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .onb-panel {
+      animation: onb-panel linear;
+      animation-timeline: view(inline);
+      /* a neighbour exactly touching the edge (0 px in view) is outside the range too */
+      animation-range: cover 0.5% cover 99.5%;
+    }
+  }
+}
+@keyframes onb-panel {
+  0% { opacity: 0.2; transform: scale(0.94); }
+  50% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0.2; transform: scale(0.94); }
+}
+
+/* ---------- Phase 4: receipt, pay sheet, tracking ----------
+   Receipt: the honest bill printed on a slip whose bottom edge is torn in 8 px scallops (a CSS mask, no image). */
+@utility receipt-edge {
+  --scallop: 8px;
+  padding-bottom: calc(var(--scallop) + 13px);
+  -webkit-mask: radial-gradient(var(--scallop) at 50% 100%, #0000 98%, #000) 50% / calc(var(--scallop) * 2.2) 100% repeat-x;
+  mask: radial-gradient(var(--scallop) at 50% 100%, #0000 98%, #000) 50% / calc(var(--scallop) * 2.2) 100% repeat-x;
+}
+/* dotted leader between a bill line and its amount */
+@utility leader {
+  flex: 1 1 auto; min-width: 13px; margin-inline: 8px; translate: 0 -4px;
+  border-bottom: 1.5px dotted #C7C7CC;
+}
+/* the delivery map: OpenStreetMap tiles, softened so the route and pins read first (tiles are unchanged images) */
+.track-map .leaflet-tile-pane { filter: grayscale(0.85) contrast(0.92) brightness(1.06); }
+.track-map .leaflet-control-attribution { font-size: 11px; background: rgba(251, 246, 236, 0.88); /* warm paper, see DESIGN_COMIC.md */ border-top-left-radius: 8px; }
+.track-map .leaflet-bar { border: 0; box-shadow: var(--shadow-card); border-radius: 12px; overflow: hidden; }
+@keyframes rider-halo {
+  0% { transform: scale(0.6); opacity: 0.55; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+.rider-halo { animation: rider-halo 1.8s var(--ease-out-soft) infinite; }
+@keyframes draw-check { to { stroke-dashoffset: 0; } }
+.draw-check { stroke-dasharray: 48; stroke-dashoffset: 48; animation: draw-check 520ms 160ms var(--ease-out-soft) forwards; }
+@media (prefers-reduced-motion: reduce) {
+  .rider-halo { animation: none; opacity: 0.25; }
+  .draw-check { animation: none; stroke-dashoffset: 0; }
+}
+
+/* ---------- "Indian indie comic" brand layer (the comic identity notes); every drawing here is original ---------- */
+
+/* paper grain: a few-KB tile (public/art/paper.webp, scripts/build-illustrations.mjs), only on large art surfaces,
+   never behind small text */
+@utility paper-grain {
+  background-image: url("/art/paper.webp");
+  background-size: 128px 128px;
+}
+
+/* the ink stroke under a section heading: one tapered brush swipe, decoration only */
+@utility ink-stroke {
+  padding-bottom: 0.7rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cpath d='M2.5 7.6c17-3.3 39-5.2 61-5.6 18-.3 35.6.5 53.6 2.2 1.2.1 1.1 1.8-.1 1.7-20.4-1-41.6-.8-62.4.4C38 7.2 21.7 8.6 4.6 9.9c-2.6.2-3.6-1.7-2.1-2.3z' fill='%23C4420E' fill-opacity='.72'/%3E%3C/svg%3E")
+              no-repeat 0 100% / 7.5rem 0.6rem;
+}
+
+/* kolam divider: two looping lines over a row of pulli dots, in banana-leaf green; at most twice a page */
+@utility kolam-divider {
+  height: 13px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 13'%3E%3Cg fill='none' stroke='%233E7A2C' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M0 6.5C3.3 0 9.8 0 13 6.5s9.8 6.5 13 0'/%3E%3Cpath d='M0 6.5C3.3 13 9.8 13 13 6.5S22.8 0 26 6.5'/%3E%3C/g%3E%3Cg fill='%233E7A2C'%3E%3Ccircle cx='6.5' cy='6.5' r='1.2'/%3E%3Ccircle cx='19.5' cy='6.5' r='1.2'/%3E%3C/g%3E%3C/svg%3E")
+              repeat-x center / 26px 13px;
+  opacity: 0.6;
+}
+
+/* block-print strip: a four-petal buta between two rules, as on hand-printed cotton; featured cards only */
+@utility block-print {
+  height: 12px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 12'%3E%3Cg fill='%236E3F22'%3E%3Crect y='0' width='24' height='1'/%3E%3Crect y='11' width='24' height='1'/%3E%3Cellipse cx='12' cy='3.7' rx='1.3' ry='1.9'/%3E%3Cellipse cx='12' cy='8.3' rx='1.3' ry='1.9'/%3E%3Cellipse cx='9.7' cy='6' rx='1.9' ry='1.3'/%3E%3Cellipse cx='14.3' cy='6' rx='1.9' ry='1.3'/%3E%3Ccircle cx='3' cy='6' r='.9'/%3E%3Ccircle cx='21' cy='6' r='.9'/%3E%3C/g%3E%3Ccircle cx='12' cy='6' r='.9' fill='%23E3A21A'/%3E%3C/svg%3E")
+              repeat-x center / 24px 12px;
+  opacity: 0.55;
+}
+
+/* ink-outline icons (Lucide, ISC, restyled): a slightly heavier pen in the header, bottom nav and empty states */
+@utility ink-icons {
+  & svg.lucide { stroke-width: 2.25; }
+}
+
+/* the hero thali: one slow turn a minute (a CSS transform only), paused on hover, still with reduced motion */
+@keyframes hero-turn { to { transform: rotate(1turn); } }
+.hero-turn { animation: hero-turn 60s linear infinite; will-change: transform; }
+.hero-stage:hover .hero-turn { animation-play-state: paused; }
+@keyframes steam-drift {
+  0%, 100% { opacity: 0; transform: translateY(6px); }
+  45% { opacity: 0.55; }
+  80% { opacity: 0; transform: translateY(-14px); }
+}
+.steam-wisp { animation: steam-drift 5.5s ease-in-out infinite; }
+.steam-wisp:nth-child(2) { animation-delay: 1.8s; }
+.steam-wisp:nth-child(3) { animation-delay: 3.6s; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-turn { animation: none; }
+  .steam-wisp { animation: none; opacity: 0; }
+}
+
+/* print: the allergy card alone (order page "Print"); everything else on the page is hidden on paper */
+@media print {
+  body:has(.print-card) * { visibility: hidden; }
+  body:has(.print-card) .print-card, body:has(.print-card) .print-card * { visibility: visible; }
+  body:has(.print-card) .print-card { position: absolute; inset: 0 0 auto 0; box-shadow: none; }
+}
