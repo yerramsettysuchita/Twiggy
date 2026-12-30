@@ -632,6 +632,7 @@ pins the city and keeps the user's limits. "ok" and "sure" are not a yes.
 ## Credits and licences
 
 Twiggy's code is under the [MIT licence](LICENSE). Photos, map data and fonts keep their own licences.
+What Twiggy stores, who receives it and how to delete it: [PRIVACY.md](PRIVACY.md) (also at /privacy on the site).
 
 <details>
 <summary><b>Every source and its licence</b></summary>
