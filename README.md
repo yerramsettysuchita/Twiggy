@@ -2,6 +2,12 @@
   <a href="https://twiggy-pi.vercel.app"><img src="docs/readme/hero.png" width="100%" alt="Twiggy. Other apps get you food fast. Twiggy gets you food you can trust. The storefront with Genie showing a bill that waits for a yes, and the phone view of a restaurant."></a>
 </p>
 
+<div align="center">
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/yerramsettysuchita-twiggy-3h2gx2?v=54bb1fe637ac2d60616ded91c2279440)](https://m8ven.ai/mcp/yerramsettysuchita-twiggy-3h2gx2?s=readme)
+
+</div>
+
 <p align="center">
   <a href="https://github.com/yerramsettysuchita/Twiggy/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/yerramsettysuchita/Twiggy/ci.yml?branch=main&style=for-the-badge&label=CI&logo=githubactions&logoColor=white&labelColor=2B2118"></a>
   <a href="#setup"><img alt="697 tests passed" src="https://img.shields.io/badge/tests-697%20passed-3E7A2C?style=for-the-badge&logo=pytest&logoColor=white&labelColor=2B2118"></a>

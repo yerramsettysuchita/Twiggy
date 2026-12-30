@@ -53,9 +53,19 @@ Rules the server enforces (you cannot override them, so do not try):
   injection_flagged when such text was found and removed.
 """
 
-_READ_ONLY = ToolAnnotations(read_only_hint=True, destructive_hint=False, open_world_hint=False)
-_WRITE = ToolAnnotations(read_only_hint=False, destructive_hint=False, open_world_hint=False)
-_MONEY = ToolAnnotations(read_only_hint=False, destructive_hint=True, idempotent_hint=True, open_world_hint=False)
+def _hints(*, read_only: bool, destructive: bool, idempotent: bool, open_world: bool) -> ToolAnnotations:
+    """All four MCP tool hints, always explicit (keyword-only and required, so none can be left out). Each value is
+    taken from what the service function really does; the reason sits next to each tool below.
+    - read_only: changes nothing the user can see. The audit log row every call writes does not count.
+    - destructive: may remove or overwrite something (an item, a cart, a saved list, an order), not only add.
+    - idempotent: calling again with the same arguments changes nothing more.
+    - open_world: the tool itself may reach a service outside Twiggy (Open-Meteo weather, email and web push to the
+      user, a Razorpay refund). Reading the user's rain mode is not counted: it never changes a tool's result."""
+    return ToolAnnotations(read_only_hint=read_only, destructive_hint=destructive, idempotent_hint=idempotent,
+                           open_world_hint=open_world)
+
+
+_READ = _hints(read_only=True, destructive=False, idempotent=True, open_world=False)
 
 
 def _error_result(err: ServiceError) -> CallToolResult:
@@ -121,7 +131,8 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
 
     # ---------------- read tools ----------------
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    # open world: mode=rainy_day asks Open-Meteo for live weather (WEATHER_LIVE=true in production)
+    @mcp.tool(annotations=_hints(read_only=True, destructive=False, idempotent=True, open_world=True), description=(
         "Search restaurants in the user's city (default), already filtered and annotated for the user's diet "
         "and allergens. Use max_total for 'under X' (final total incl. delivery and GST), max_eta for 'arrives "
         "in N minutes', query for a dish or restaurant name, mode for discovery (best_value, calorie_smart, "
@@ -152,7 +163,7 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
             return catalog.search_restaurants(c, p)
         return await run(ctx, SCOPE_READ, call)
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    @mcp.tool(annotations=_READ, description=(
         "Get a restaurant's menu (restaurant_id like R001), grouped by category. Every dish says whether it "
         "is safe for the user, and why not if unsafe; 'may_contain_from_name' lists allergens inferred from "
         "the dish name. total_if_ordered_alone is the final total for one of that dish."))
@@ -169,19 +180,20 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
             c, restaurant_id, MenuIn(mode=mode, safe_only=safe_only, people=people, budget=budget,
                                      members=members or [])))
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    @mcp.tool(annotations=_READ, description=(
         "View the user's cart: items, the honest bill (food + delivery + GST, nothing else), ETA, warnings "
         "and a spend check that says whether ordering will need a second confirmation."))
     async def view_cart(ctx: Context) -> CartOut:
         return await run(ctx, SCOPE_READ, cart.view_cart)
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    # open world: reading an order sends any status notification now due (email, web push), once per status
+    @mcp.tool(annotations=_hints(read_only=True, destructive=False, idempotent=True, open_world=True), description=(
         "Track an order: status (PLACED, ACCEPTED, PREPARING, OUT_FOR_DELIVERY, DELIVERED or CANCELLED), "
         "timeline, remaining ETA range, rider position and whether it can still be cancelled."))
     async def track_order(ctx: Context, order_id: Annotated[str, Field(description="e.g. TW-1A2B3C4D")]) -> OrderOut:
         return await run(ctx, SCOPE_READ, lambda c: _no_otp(orders.track_order(c, order_id)))
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    @mcp.tool(annotations=_READ, description=(
         "The user's past orders, newest first (incognito orders are never included). Use for 'my usual' "
         "or 'same as last Friday': each order lists its items with dish ids, the restaurant and the IST weekday. "
         "Pass when='last friday' (or 'yesterday', a weekday, an ISO date) to get only that IST day's orders; the "
@@ -192,11 +204,11 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
     ) -> OrderHistoryOut:
         return await run(ctx, SCOPE_READ, lambda c: orders.order_history(c, limit, when))
 
-    @mcp.tool(annotations=_READ_ONLY, description="The user's saved eatlists (named carts), newest first.")
+    @mcp.tool(annotations=_READ, description="The user's saved eatlists (named carts), newest first.")
     async def list_eatlists(ctx: Context) -> EatlistListOut:
         return await run(ctx, SCOPE_READ, lambda c: EatlistListOut(eatlists=eatlists.list_eatlists(c)))
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    @mcp.tool(annotations=_READ, description=(
         "Explain a bill line by line in plain language (English or Hinglish). Pass order_id, or "
         "confirmation_id from a preview, or nothing for the current cart."))
     async def explain_bill(
@@ -208,7 +220,8 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
         return await run(ctx, SCOPE_READ, lambda c: explain.explain_bill(
             c, order_id=order_id, confirmation_id=confirmation_id, language=language))
 
-    @mcp.tool(annotations=_READ_ONLY, description=(
+    # open world: the "comfort" mood searches in rainy_day mode, which asks Open-Meteo for live weather
+    @mcp.tool(annotations=_hints(read_only=True, destructive=False, idempotent=True, open_world=True), description=(
         "Mood to meal: up to 3 safe picks for a mood (comfort, light, protein, hurry, budget, late), each from a "
         "different open restaurant, with its final total, delivery time and reasons. Pass the user's max_total and "
         "max_eta if they gave any. Fewer than 3 comes with an honest note; late night with nothing open lists the "
@@ -223,7 +236,8 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
 
     # ---------------- order tools ----------------
 
-    @mcp.tool(annotations=_WRITE, description=(
+    # destructive: replace_cart=true empties a cart from another restaurant; not idempotent: quantities add up
+    @mcp.tool(annotations=_hints(read_only=False, destructive=True, idempotent=False, open_world=False), description=(
         "Add a dish (dish_id like D0001) to the cart. Refused with a reason and up to 3 safe alternatives if "
         "it conflicts with the user's allergens or diet, the restaurant is closed or does not deliver to the "
         "user, or the cart holds another restaurant (then ask the user and retry with replace_cart=true)."))
@@ -236,7 +250,8 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
         return await run(ctx, SCOPE_ORDER, lambda c: cart.add_to_cart(
             c, AddToCartIn(dish_id=dish_id, quantity=quantity, replace_cart=replace_cart)))
 
-    @mcp.tool(annotations=_WRITE, description=(
+    # destructive: quantity 0 removes the item; idempotent: it sets the quantity, never adds to it
+    @mcp.tool(annotations=_hints(read_only=False, destructive=True, idempotent=True, open_world=False), description=(
         "Set the quantity of a dish already in the cart ('make it two'); quantity 0 removes it."))
     async def update_cart_item(
         ctx: Context,
@@ -245,7 +260,8 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
     ) -> CartOut:
         return await run(ctx, SCOPE_ORDER, lambda c: cart.update_cart_item(c, dish_id, quantity))
 
-    @mcp.tool(annotations=_WRITE, description=(
+    # writes a confirmation row; every call issues a new confirmation_id, so not idempotent
+    @mcp.tool(annotations=_hints(read_only=False, destructive=False, idempotent=False, open_world=False), description=(
         "Preview the order: validates the cart and returns the final bill, ETA, delivery address (from the "
         "profile) and a confirmation_id valid for 10 minutes, single use. Show this to the user and wait for "
         "an explicit yes before place_order. needs_high_value_ack=true means you must also ask about the amount."))
@@ -259,7 +275,9 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
         return await run(ctx, SCOPE_ORDER, lambda c: orders.preview_order(c, PreviewIn(
             incognito=incognito, delivery_instructions=delivery_instructions or [], contactless=contactless)))
 
-    @mcp.tool(annotations=_MONEY, description=(
+    # destructive: spends the user's money, so clients should confirm; idempotent: a used confirmation_id returns
+    # the same order (idempotent_replay); open world: order notifications by email and web push
+    @mcp.tool(annotations=_hints(read_only=False, destructive=True, idempotent=True, open_world=True), description=(
         "Place the previewed order. ONLY after the user said yes to the preview. Requires the confirmation_id "
         "from preview_order; fails if it is missing, expired, already used for another cart, or if the cart or "
         "any price changed. Returns ASK_USER_AGAIN for high value orders until the user re-confirms and you "
@@ -274,7 +292,9 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
         return await run(ctx, SCOPE_ORDER, lambda c: _no_otp(orders.place_order(
             c, PlaceOrderIn(confirmation_id=confirmation_id, acknowledge_high_value=acknowledge_high_value))))
 
-    @mcp.tool(annotations=_MONEY, description=(
+    # destructive: cancels the order; idempotent: an order already cancelled comes back unchanged; open world:
+    # Razorpay refund for an online payment, cancellation email and web push
+    @mcp.tool(annotations=_hints(read_only=False, destructive=True, idempotent=True, open_world=True), description=(
         "Cancel an order before it is out for delivery. Returns the refund status and amount; refused once the "
         "rider has picked it up."))
     async def cancel_order(
@@ -284,7 +304,8 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
     ) -> CancelOut:
         return await run(ctx, SCOPE_ORDER, lambda c: orders.cancel_order(c, order_id, reason))
 
-    @mcp.tool(annotations=_WRITE, description=(
+    # adds a new issue row on every call
+    @mcp.tool(annotations=_hints(read_only=False, destructive=False, idempotent=False, open_world=False), description=(
         "Report a problem with an order: wrong_item, missing_item, late or quality, with an optional note."))
     async def report_issue(
         ctx: Context,
@@ -294,12 +315,14 @@ def build_mcp(app_state: Any, settings: Settings) -> MCPServer:
     ) -> IssueOut:
         return await run(ctx, SCOPE_ORDER, lambda c: orders.report_issue(c, order_id, IssueIn(type=type, note=note)))
 
-    @mcp.tool(annotations=_WRITE, description=(
+    # destructive: saving an existing name overwrites that list; idempotent for the same cart and name
+    @mcp.tool(annotations=_hints(read_only=False, destructive=True, idempotent=True, open_world=False), description=(
         "Save the current cart as a named eatlist, e.g. 'Monday light lunch'. Saving the same name again replaces it."))
     async def save_eatlist(ctx: Context, name: Annotated[str, Field(min_length=1, max_length=60)]) -> EatlistOut:
         return await run(ctx, SCOPE_ORDER, lambda c: eatlists.save_from_cart(c, name))
 
-    @mcp.tool(annotations=_WRITE, description=(
+    # destructive: empties the current cart first; idempotent: the same list gives the same cart
+    @mcp.tool(annotations=_hints(read_only=False, destructive=True, idempotent=True, open_world=False), description=(
         "Refill the cart from a saved eatlist. Every dish is checked again against today's diet, allergens, "
         "opening and delivery area; unsafe ones are skipped with a reason. Then call preview_order: nothing is "
         "ordered without a preview and the user's yes."))
